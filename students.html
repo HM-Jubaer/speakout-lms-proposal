@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Students · Speakout LMS</title>
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app" data-page="students" data-role="Front desk" data-user="FD">
+<main class="main"><div class="content">
+
+  <div class="page-head">
+    <div>
+      <div class="eyebrow">Students</div>
+      <h1>Every student, one complete record</h1>
+      <p>Profile, guardian, batches, attendance, test scores, payments and documents in one place.</p>
+    </div>
+    <div class="actions"><span class="btn btn-ghost">Export</span><span class="btn btn-ghost">Print ID cards</span><a class="btn btn-primary" href="admissions.html">+ Add student</a></div>
+  </div>
+
+  <div class="grid g-2-1">
+    <div class="card flush">
+      <div class="card-head" style="flex-wrap:wrap">
+        <div class="chips" data-single><span class="chip on">All 1,284</span><span class="chip">On campus</span><span class="chip">Online</span><span class="chip">Hybrid</span><span class="chip">Dues pending</span><span class="chip">Alumni</span></div>
+      </div>
+      <div class="table-wrap mt"><table class="table">
+        <thead><tr><th>Student</th><th>Course · Batch</th><th>Mode</th><th>Attendance</th><th>Fees</th></tr></thead>
+        <tbody>
+          <tr style="background:#FAFBFC"><td><div class="person"><div class="avatar sm red">RA</div><div><b>Rafiul Alam</b><span>SO-2611 · 01712 XXXXXX</span></div></div></td><td>IELTS Academic · IA-24</td><td><span class="badge b-red plain">Campus</span></td><td><div class="progress blue" style="width:90px"><i style="width:92%"></i></div><span class="small muted">92%</span></td><td><span class="badge b-blue">Clear</span></td></tr>
+          <tr><td><div class="person"><div class="avatar sm blue">MI</div><div><b>Mahiya Islam</b><span>SO-2598 · Dhaka</span></div></div></td><td>Spoken English · SE-11</td><td><span class="badge b-blue plain">Online</span></td><td><div class="progress blue" style="width:90px"><i style="width:85%"></i></div><span class="small muted">85%</span></td><td><span class="badge b-blue">Clear</span></td></tr>
+          <tr><td><div class="person"><div class="avatar sm gold">SC</div><div><b>Sabbir Chowdhury</b><span>SO-2577</span></div></div></td><td>IELTS General · IG-09</td><td><span class="badge b-gold plain">Hybrid</span></td><td><div class="progress gold" style="width:90px"><i style="width:74%"></i></div><span class="small muted">74%</span></td><td><span class="badge b-gold">1 instalment due</span></td></tr>
+          <tr><td><div class="person"><div class="avatar sm coral">TN</div><div><b>Tasnim Nahar</b><span>SO-2550 · Guardian: Mr. Nahar</span></div></div></td><td>Kids English · KE-07</td><td><span class="badge b-red plain">Campus</span></td><td><div class="progress blue" style="width:90px"><i style="width:96%"></i></div><span class="small muted">96%</span></td><td><span class="badge b-blue">Clear</span></td></tr>
+          <tr><td><div class="person"><div class="avatar sm">JK</div><div><b>Jannatul Kubra</b><span>SO-2541</span></div></div></td><td>IELTS Academic · IA-22</td><td><span class="badge b-red plain">Campus</span></td><td><div class="progress" style="width:90px"><i style="width:61%;background:var(--coral)"></i></div><span class="small muted">61%</span></td><td><span class="badge b-coral">Overdue ৳4,000</span></td></tr>
+          <tr><td><div class="person"><div class="avatar sm blue">AH</div><div><b>Arif Hasan</b><span>SO-2530 · Sylhet</span></div></div></td><td>Business English · BE-03</td><td><span class="badge b-blue plain">Online</span></td><td><div class="progress blue" style="width:90px"><i style="width:88%"></i></div><span class="small muted">88%</span></td><td><span class="badge b-blue">Clear</span></td></tr>
+          <tr><td><div class="person"><div class="avatar sm red">NS</div><div><b>Nabila Sultana</b><span>SO-2502</span></div></div></td><td>PTE Academic · PT-02</td><td><span class="badge b-red plain">Campus</span></td><td><div class="progress blue" style="width:90px"><i style="width:90%"></i></div><span class="small muted">90%</span></td><td><span class="badge b-gold">Scholarship 25%</span></td></tr>
+        </tbody>
+      </table></div>
+    </div>
+
+    <div class="card">
+      <div class="row" style="gap:14px">
+        <div class="avatar red" style="width:60px;height:60px;font-size:20px">RA</div>
+        <div><h2 style="margin:0">Rafiul Alam</h2><span class="muted small">SO-2611 · joined 2 Nov · age 22</span><div class="row" style="margin-top:6px;gap:6px"><span class="badge b-blue">Active</span><span class="badge b-red plain">On campus</span></div></div>
+      </div>
+      <div class="tabs mt" data-tabs="sp"><button class="tab active" data-t="o">Overview</button><button class="tab" data-t="p">Payments</button><button class="tab" data-t="d">Documents</button></div>
+      <div data-panel-group="sp">
+        <div data-panel="o">
+          <div class="list">
+            <div class="list-item"><span class="grow muted">Course</span><b>IELTS Academic · IA-24</b></div>
+            <div class="list-item"><span class="grow muted">Teacher</span><b>Farzana Haque</b></div>
+            <div class="list-item"><span class="grow muted">Target band</span><b>7.0 (Canada, Sept intake)</b></div>
+            <div class="list-item"><span class="grow muted">Last mock test</span><b>6.5 overall</b></div>
+            <div class="list-item"><span class="grow muted">Guardian</span><b>Mr. Alam · 01819 XXXXXX</b></div>
+          </div>
+          <h3 class="mt">Skill progress</h3>
+          <div class="hbar"><span>Listening</span><div class="progress blue"><i style="width:78%"></i></div><b>7.0</b></div>
+          <div class="hbar"><span>Reading</span><div class="progress blue"><i style="width:72%"></i></div><b>6.5</b></div>
+          <div class="hbar"><span>Writing</span><div class="progress gold"><i style="width:62%"></i></div><b>6.0</b></div>
+          <div class="hbar"><span>Speaking</span><div class="progress blue"><i style="width:72%"></i></div><b>6.5</b></div>
+        </div>
+        <div data-panel="p" hidden>
+          <div class="list">
+            <div class="list-item"><div class="grow"><b>Admission fee</b><span class="sub">2 Nov · bKash</span></div><span class="badge b-blue">Paid</span></div>
+            <div class="list-item"><div class="grow"><b>Instalment 1 of 2</b><span class="sub">2 Nov · Cash</span></div><span class="badge b-blue">Paid</span></div>
+            <div class="list-item"><div class="grow"><b>Instalment 2 of 2</b><span class="sub">Due 2 Dec</span></div><span class="badge b-gold">Upcoming</span></div>
+          </div>
+        </div>
+        <div data-panel="d" hidden>
+          <div class="list">
+            <div class="list-item"><div class="grow"><b>NID / Birth certificate</b><span class="sub">Uploaded at admission</span></div><span class="badge b-blue">Verified</span></div>
+            <div class="list-item"><div class="grow"><b>Passport copy</b><span class="sub">For IELTS registration help</span></div><span class="badge b-blue">Verified</span></div>
+            <div class="list-item"><div class="grow"><b>Photo</b><span class="sub">Used on ID card</span></div><span class="badge b-blue">On file</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="row mt wrap"><span class="btn btn-ghost btn-sm">Send SMS</span><span class="btn btn-ghost btn-sm">Transfer batch</span><span class="btn btn-ghost btn-sm">Collect fee</span></div>
+    </div>
+  </div>
+
+</div></main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

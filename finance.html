@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fees and Finance · Speakout LMS</title>
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app" data-page="finance" data-role="Accounts" data-user="AC">
+<main class="main"><div class="content">
+
+  <div class="page-head">
+    <div>
+      <div class="eyebrow">Fees and finance</div>
+      <h1>Every taka in and out, tracked</h1>
+      <p>Fees, instalments, discounts, online payments, expenses, salaries and profit, with a daily cash report for each counter.</p>
+    </div>
+    <div class="actions"><span class="btn btn-ghost">Record expense</span><span class="btn btn-primary">Collect fee</span></div>
+  </div>
+
+  <div class="grid g-4">
+    <div class="card kpi"><div class="label"><span class="kpi-icon ic-blue">৳</span>Income (November)</div><div class="value">৳ 18.4L</div><div class="delta up">+9% vs October</div></div>
+    <div class="card kpi"><div class="label"><span class="kpi-icon ic-navy">৳</span>Expenses (November)</div><div class="value">৳ 9.5L</div><div class="delta muted">Salaries 68% of costs</div></div>
+    <div class="card kpi"><div class="label"><span class="kpi-icon ic-gold">৳</span>Net profit</div><div class="value">৳ 8.9L</div><div class="delta up">48% margin</div></div>
+    <div class="card kpi"><div class="label"><span class="kpi-icon ic-coral">!</span>Outstanding dues</div><div class="value">৳ 3.9L</div><div class="delta down">37 overdue instalments</div></div>
+  </div>
+
+  <div class="tabs mt" data-tabs="fn"><button class="tab active" data-t="col">Collections</button><button class="tab" data-t="due">Dues and instalments</button><button class="tab" data-t="exp">Expenses and payroll</button><button class="tab" data-t="pl">Profit and loss</button></div>
+
+  <div data-panel-group="fn">
+    <div data-panel="col">
+      <div class="grid g-2-1">
+        <div class="card flush">
+          <div class="card-head"><h2>Today's transactions</h2><div class="chips" data-single><span class="chip on">All</span><span class="chip">Cash</span><span class="chip">bKash / Nagad</span><span class="chip">Card</span></div></div>
+          <div class="table-wrap mt"><table class="table">
+            <thead><tr><th>Receipt</th><th>Student</th><th>For</th><th>Method</th><th>Collected by</th><th class="num">Amount</th></tr></thead>
+            <tbody>
+              <tr><td class="mono">RC-10482</td><td><b>Rafiul Alam</b></td><td>IELTS Academic · instalment 1</td><td><span class="badge b-red plain">bKash</span></td><td>Online</td><td class="num">৳ 9,000</td></tr>
+              <tr><td class="mono">RC-10481</td><td><b>Mahiya Islam</b></td><td>Spoken English · full</td><td><span class="badge b-gray plain">Cash</span></td><td>Front desk 1</td><td class="num">৳ 6,500</td></tr>
+              <tr><td class="mono">RC-10480</td><td><b>Sabbir Chowdhury</b></td><td>IELTS General · instalment 2</td><td><span class="badge b-blue plain">Card</span></td><td>Online</td><td class="num">৳ 4,000</td></tr>
+              <tr><td class="mono">RC-10479</td><td><b>Tasnim Nahar</b></td><td>Kids English · month 2</td><td><span class="badge b-gold plain">Nagad</span></td><td>Online</td><td class="num">৳ 5,000</td></tr>
+              <tr><td class="mono">RC-10478</td><td><b>Nabila Sultana</b></td><td>PTE · after 25% scholarship</td><td><span class="badge b-gray plain">Cash</span></td><td>Front desk 2</td><td class="num">৳ 7,500</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+        <div>
+          <div class="card">
+            <h2>Money receipt</h2>
+            <div style="border:1px dashed var(--border);border-radius:12px;padding:16px">
+              <div class="row between"><img src="logo-wordmark.svg" alt="Speakout" style="height:20px"><span class="mono small">RC-10482</span></div>
+              <div class="divider"></div>
+              <div class="row between small"><span class="muted">Student</span><b>Rafiul Alam · SO-2611</b></div>
+              <div class="row between small" style="margin-top:6px"><span class="muted">Course</span><b>IELTS Academic · IA-24</b></div>
+              <div class="row between small" style="margin-top:6px"><span class="muted">Paid via</span><b>bKash · TrxID 9KX2...</b></div>
+              <div class="divider"></div>
+              <div class="row between"><b>Total paid</b><b style="font-size:18px;color:var(--navy)">৳ 9,000</b></div>
+              <div class="row between small" style="margin-top:4px"><span class="muted">Remaining</span><span>৳ 9,000 due 2 Dec</span></div>
+            </div>
+            <div class="row mt"><span class="btn btn-ghost btn-sm">Print</span><span class="btn btn-ghost btn-sm">Send by SMS</span><span class="btn btn-ghost btn-sm">PDF</span></div>
+          </div>
+          <div class="card mt">
+            <h3>Today by counter</h3>
+            <div class="list">
+              <div class="list-item"><span class="grow">Front desk 1 (cash)</span><b>৳ 42,500</b></div>
+              <div class="list-item"><span class="grow">Front desk 2 (cash)</span><b>৳ 28,000</b></div>
+              <div class="list-item"><span class="grow">Online gateway</span><b>৳ 61,200</b></div>
+            </div>
+            <span class="btn btn-navy btn-sm mt">Close day and print cash report</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div data-panel="due" hidden>
+      <div class="grid g-2-1">
+        <div class="card flush">
+          <div class="card-head"><h2>Dues list</h2><span class="btn btn-primary btn-sm">Send reminder to all overdue</span></div>
+          <div class="table-wrap mt"><table class="table">
+            <thead><tr><th>Student</th><th>Plan</th><th>Due date</th><th>Status</th><th class="num">Due</th></tr></thead>
+            <tbody>
+              <tr><td><b>Jannatul Kubra</b><div class="small muted">IA-22</div></td><td>3 instalments</td><td>15 Nov</td><td><span class="badge b-coral">13 days overdue</span></td><td class="num">৳ 4,000</td></tr>
+              <tr><td><b>Sabbir Chowdhury</b><div class="small muted">IG-09</div></td><td>3 instalments</td><td>1 Dec</td><td><span class="badge b-gold">Due in 3 days</span></td><td class="num">৳ 4,000</td></tr>
+              <tr><td><b>Rafiul Alam</b><div class="small muted">IA-24</div></td><td>2 instalments</td><td>2 Dec</td><td><span class="badge b-gold">Due in 4 days</span></td><td class="num">৳ 9,000</td></tr>
+              <tr><td><b>Kids batch KE-07</b><div class="small muted">15 students</div></td><td>Monthly</td><td>5 Dec</td><td><span class="badge b-gray">Upcoming</span></td><td class="num">৳ 75,000</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+        <div class="card">
+          <h2>Fee rules</h2>
+          <div class="list">
+            <div class="list-item"><div class="grow"><b>Instalment plans</b><span class="sub">Full, 2 or 3 parts, or monthly for kids</span></div></div>
+            <div class="list-item"><div class="grow"><b>Discounts and scholarships</b><span class="sub">Sibling, early bird, merit, staff. Over 20% needs director approval</span></div></div>
+            <div class="list-item"><div class="grow"><b>Late fee</b><span class="sub">Optional, added automatically after a grace period</span></div></div>
+            <div class="list-item"><div class="grow"><b>Refunds and transfers</b><span class="sub">Approval flow and full audit trail</span></div></div>
+            <div class="list-item"><div class="grow"><b>Auto reminders</b><span class="sub">SMS 3 days before, on the day, and 3 days after</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div data-panel="exp" hidden>
+      <div class="grid g-2">
+        <div class="card">
+          <h2>Expenses by category · November</h2>
+          <div class="hbar"><span>Teacher salaries</span><div class="progress navy"><i style="width:90%"></i></div><b>৳ 5.1L</b></div>
+          <div class="hbar"><span>Staff salaries</span><div class="progress navy"><i style="width:28%"></i></div><b>৳ 1.4L</b></div>
+          <div class="hbar"><span>Rent and utilities</span><div class="progress"><i style="width:30%"></i></div><b>৳ 1.5L</b></div>
+          <div class="hbar"><span>Marketing</span><div class="progress gold"><i style="width:16%"></i></div><b>৳ 0.8L</b></div>
+          <div class="hbar"><span>Books and printing</span><div class="progress blue"><i style="width:8%"></i></div><b>৳ 0.4L</b></div>
+          <div class="hbar"><span>Software and SMS</span><div class="progress blue"><i style="width:6%"></i></div><b>৳ 0.3L</b></div>
+        </div>
+        <div class="card flush">
+          <div class="card-head"><h2>Payroll · November</h2><span class="btn btn-primary btn-sm">Approve payroll</span></div>
+          <div class="table-wrap mt"><table class="table">
+            <thead><tr><th>Name</th><th>Type</th><th class="num">Classes</th><th class="num">Payable</th></tr></thead>
+            <tbody>
+              <tr><td><b>Farzana Haque</b></td><td>Full time</td><td class="num">52</td><td class="num">৳ 85,000</td></tr>
+              <tr><td><b>Tanvir Ahmed</b></td><td>Full time</td><td class="num">48</td><td class="num">৳ 78,000</td></tr>
+              <tr><td><b>Sadia Karim</b></td><td>Per class</td><td class="num">26</td><td class="num">৳ 39,000</td></tr>
+              <tr><td><b>Nusrat Jahan</b></td><td>Part time</td><td class="num">32</td><td class="num">৳ 42,000</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+      </div>
+    </div>
+
+    <div data-panel="pl" hidden>
+      <div class="card">
+        <div class="card-head"><h2>Profit and loss · last 6 months</h2><span class="btn btn-ghost btn-sm">Export to Excel</span></div>
+        <div class="table-wrap"><table class="table">
+          <thead><tr><th></th><th class="num">Jun</th><th class="num">Jul</th><th class="num">Aug</th><th class="num">Sep</th><th class="num">Oct</th><th class="num">Nov</th></tr></thead>
+          <tbody>
+            <tr><td><b>Course fees</b></td><td class="num">17.2L</td><td class="num">16.4L</td><td class="num">18.1L</td><td class="num">19.0L</td><td class="num">16.9L</td><td class="num">17.3L</td></tr>
+            <tr><td><b>Other income</b> <span class="muted small">(books, tests)</span></td><td class="num">1.8L</td><td class="num">1.6L</td><td class="num">1.9L</td><td class="num">2.0L</td><td class="num">2.1L</td><td class="num">1.1L</td></tr>
+            <tr><td><b>Expenses</b></td><td class="num">9.0L</td><td class="num">9.2L</td><td class="num">9.4L</td><td class="num">9.8L</td><td class="num">9.6L</td><td class="num">9.5L</td></tr>
+            <tr><td><b style="color:var(--red)">Net profit</b></td><td class="num"><b>10.0L</b></td><td class="num"><b>8.8L</b></td><td class="num"><b>10.6L</b></td><td class="num"><b>11.2L</b></td><td class="num"><b>9.4L</b></td><td class="num"><b>8.9L</b></td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div>
+  </div>
+
+</div></main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

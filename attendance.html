@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attendance · Speakout LMS</title>
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app" data-page="attendance" data-role="Teacher" data-user="FH">
+<main class="main"><div class="content">
+
+  <div class="page-head">
+    <div>
+      <div class="eyebrow">Attendance</div>
+      <h1>Attendance for campus and online classes</h1>
+      <p>Teachers mark it in seconds on a phone, online classes log it automatically, and guardians get an SMS when a student is absent.</p>
+    </div>
+    <div class="actions"><span class="btn btn-ghost">Show class QR code</span><span class="btn btn-primary">Save attendance</span></div>
+  </div>
+
+  <div class="grid g-4">
+    <div class="card kpi"><div class="label">Present today</div><div class="value">91%</div><div class="delta up">612 of 673 students</div></div>
+    <div class="card kpi"><div class="label">Absent today</div><div class="value">61</div><div class="delta muted">Absence SMS sent to guardians</div></div>
+    <div class="card kpi"><div class="label">Late arrivals</div><div class="value">18</div><div class="delta muted">Marked after 10 minutes</div></div>
+    <div class="card kpi"><div class="label">Below 70% this month</div><div class="value">12</div><div class="delta down">Counsellor follow up</div></div>
+  </div>
+
+  <div class="grid g-2-1 mt">
+    <div class="card flush">
+      <div class="card-head"><div><h2>IA-24 · IELTS Academic</h2><span class="small muted">Saturday 28 Nov · 9:00 · Room 3</span></div><div class="chips"><span class="chip on">Mark all present</span></div></div>
+      <div class="table-wrap mt"><table class="table">
+        <thead><tr><th>Student</th><th>Status</th><th>Check-in</th><th>Note</th></tr></thead>
+        <tbody>
+          <tr><td><div class="person"><div class="avatar sm red">RA</div><div><b>Rafiul Alam</b><span>SO-2611</span></div></div></td><td><div class="chips" data-single><span class="chip on">Present</span><span class="chip">Late</span><span class="chip">Absent</span></div></td><td class="mono">8:56 · QR</td><td class="muted">None</td></tr>
+          <tr><td><div class="person"><div class="avatar sm">JK</div><div><b>Jannatul Kubra</b><span>SO-2541</span></div></div></td><td><div class="chips" data-single><span class="chip">Present</span><span class="chip">Late</span><span class="chip on">Absent</span></div></td><td class="muted">Not checked in</td><td><span class="badge b-coral">3rd absence · SMS sent</span></td></tr>
+          <tr><td><div class="person"><div class="avatar sm blue">FY</div><div><b>Farhana Yasmin</b><span>SO-2620</span></div></div></td><td><div class="chips" data-single><span class="chip">Present</span><span class="chip on">Late</span><span class="chip">Absent</span></div></td><td class="mono">9:14 · Teacher</td><td class="muted">Traffic</td></tr>
+          <tr><td><div class="person"><div class="avatar sm gold">MH</div><div><b>Mehedi Hasan</b><span>SO-2618</span></div></div></td><td><div class="chips" data-single><span class="chip on">Present</span><span class="chip">Late</span><span class="chip">Absent</span></div></td><td class="mono">8:59 · QR</td><td class="muted">None</td></tr>
+          <tr><td><div class="person"><div class="avatar sm coral">SA</div><div><b>Sumaiya Akter</b><span>SO-2604</span></div></div></td><td><div class="chips" data-single><span class="chip on">Present</span><span class="chip">Late</span><span class="chip">Absent</span></div></td><td class="mono">9:02 · Zoom</td><td><span class="badge b-blue plain">Joined online</span></td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div>
+      <div class="card">
+        <h2>Ways to take attendance</h2>
+        <div class="list">
+          <div class="list-item"><span class="kpi-icon ic-red">QR</span><div class="grow"><b>QR code scan</b><span class="sub">Students scan the class code with the Speakout app</span></div><span class="scope-pill scope-core">Core</span></div>
+          <div class="list-item"><span class="kpi-icon ic-blue">On</span><div class="grow"><b>Online auto attendance</b><span class="sub">Join time and duration pulled from Zoom / Meet</span></div><span class="scope-pill scope-core">Core</span></div>
+          <div class="list-item"><span class="kpi-icon ic-navy">T</span><div class="grow"><b>Teacher roll call</b><span class="sub">One tap per student on phone or tablet</span></div><span class="scope-pill scope-core">Core</span></div>
+          <div class="list-item"><span class="kpi-icon ic-gold">ID</span><div class="grow"><b>Fingerprint / RFID card</b><span class="sub">Device at the entrance syncs to the system</span></div><span class="scope-pill scope-opt">Optional</span></div>
+        </div>
+      </div>
+      <div class="card mt">
+        <h3>Attendance by batch (this month)</h3>
+        <div class="hbar"><span>KE-07 Kids</span><div class="progress blue"><i style="width:96%"></i></div><b>96%</b></div>
+        <div class="hbar"><span>IA-24 IELTS</span><div class="progress blue"><i style="width:91%"></i></div><b>91%</b></div>
+        <div class="hbar"><span>SE-11 Spoken</span><div class="progress blue"><i style="width:86%"></i></div><b>86%</b></div>
+        <div class="hbar"><span>IG-09 Hybrid</span><div class="progress gold"><i style="width:79%"></i></div><b>79%</b></div>
+      </div>
+    </div>
+  </div>
+
+</div></main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

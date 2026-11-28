@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student App View · Speakout LMS</title>
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="app.css">
+<style>
+  .phones { display: flex; gap: 28px; flex-wrap: wrap; justify-content: center; }
+  .phone { width: 300px; max-width: 100%; background: var(--n-900); border-radius: 38px; padding: 12px; box-shadow: var(--shadow-lg); }
+  .screen { background: var(--n-50); border-radius: 28px; overflow: hidden; height: 600px; display: flex; flex-direction: column; }
+  .s-top { background: var(--navy); color: #fff; padding: 22px 18px 18px; }
+  .s-top img { height: 16px; width: auto; }
+  .s-body { padding: 14px; display: flex; flex-direction: column; gap: 10px; overflow: hidden; flex: 1; }
+  .s-card { background: #fff; border-radius: 14px; padding: 12px; border: 1px solid var(--border); font-size: 12.5px; }
+  .s-card b { color: var(--navy); }
+  .s-nav { display: flex; justify-content: space-around; background: #fff; border-top: 1px solid var(--border); padding: 10px 0 14px; font-size: 10.5px; color: var(--muted); font-weight: 600; }
+  .s-nav .on { color: var(--red); }
+  .s-label { font-size: 10.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="app" data-page="student-portal" data-role="Student" data-user="RA">
+<main class="main"><div class="content">
+
+  <div class="page-head">
+    <div>
+      <div class="eyebrow">Student portal</div>
+      <h1>What a student sees on their phone</h1>
+      <p>Works in any phone browser from day one. Native Android and iPhone apps are an optional add-on with the same screens.</p>
+    </div>
+  </div>
+
+  <div class="phones">
+    <div class="phone"><div class="screen">
+      <div class="s-top"><img src="logo-wordmark-white.svg" alt="Speakout"><div style="margin-top:14px;font-size:12px;opacity:.75">Good morning</div><div style="font-size:18px;font-weight:700">Rafiul Alam</div><div style="font-size:12px;opacity:.75">IELTS Academic · IA-24</div></div>
+      <div class="s-body">
+        <div class="s-card" style="border-left:3px solid var(--red)"><div class="s-label">Next class</div><b style="font-size:14px">Reading: matching headings</b><div class="muted">Today 9:00 · Room 3 · Farzana Haque</div><div class="row" style="margin-top:8px"><span class="btn btn-primary btn-sm">Scan QR to check in</span></div></div>
+        <div class="s-card"><div class="row between"><span class="s-label">Course progress</span><b>58%</b></div><div class="progress" style="margin-top:8px"><i style="width:58%"></i></div><div class="muted" style="margin-top:6px">Week 7 of 12 · 21 of 36 lessons</div></div>
+        <div class="s-card"><div class="row between"><div><div class="s-label">Attendance</div><b style="font-size:18px">92%</b></div><div><div class="s-label">Last mock</div><b style="font-size:18px">6.5</b></div><div><div class="s-label">Target</div><b style="font-size:18px">7.0</b></div></div></div>
+        <div class="s-card" style="background:var(--gold-soft);border-color:#F3DFA8"><div class="s-label">Homework due</div><b>Timed reading, 20 min</b><div class="muted">Before Monday's class</div></div>
+      </div>
+      <div class="s-nav"><span class="on">Home</span><span>Classes</span><span>Lessons</span><span>Results</span><span>Fees</span></div>
+    </div></div>
+
+    <div class="phone"><div class="screen">
+      <div class="s-top"><div style="font-size:12px;opacity:.75">Unit 3 · Reading strategies</div><div style="font-size:17px;font-weight:700">3.2 Skimming and scanning</div></div>
+      <div class="s-body">
+        <div style="background:var(--navy);border-radius:14px;aspect-ratio:16/9;display:grid;place-items:center;color:#fff;font-size:28px">▶</div>
+        <div class="s-card"><b>Video · 12 min</b><div class="progress blue" style="margin-top:8px"><i style="width:100%"></i></div><div class="muted" style="margin-top:4px">Watched</div></div>
+        <div class="s-card"><b>Worksheet · 3 passages</b><div class="muted">PDF · open or print</div></div>
+        <div class="s-card"><b>Quiz · 13 questions</b><div class="muted">Score 11 / 13 · auto marked</div></div>
+        <div class="s-card" style="border-left:3px solid var(--red)"><b>Recording of Tuesday's class</b><div class="muted">58 min · rewatch any time</div></div>
+      </div>
+      <div class="s-nav"><span>Home</span><span>Classes</span><span class="on">Lessons</span><span>Results</span><span>Fees</span></div>
+    </div></div>
+
+    <div class="phone"><div class="screen">
+      <div class="s-top"><div style="font-size:12px;opacity:.75">My fees</div><div style="font-size:24px;font-weight:800">৳ 9,000 <span style="font-size:12px;font-weight:500;opacity:.75">due 2 Dec</span></div></div>
+      <div class="s-body">
+        <div class="s-card"><div class="s-label">Pay with</div><div class="row" style="gap:6px;margin-top:8px;flex-wrap:wrap"><span class="chip on">bKash</span><span class="chip">Nagad</span><span class="chip">Card</span></div><span class="btn btn-primary" style="width:100%;justify-content:center;margin-top:10px">Pay ৳ 9,000</span></div>
+        <div class="s-label" style="margin-top:4px">History</div>
+        <div class="s-card row between"><div><b>Instalment 1</b><div class="muted">2 Nov · Cash</div></div><span class="badge b-blue">Paid</span></div>
+        <div class="s-card row between"><div><b>Admission fee</b><div class="muted">2 Nov · bKash</div></div><span class="badge b-blue">Paid</span></div>
+        <div class="s-card row between"><div><b>Mock test fee</b><div class="muted">22 Nov · bKash</div></div><span class="badge b-blue">Paid</span></div>
+        <div class="muted small" style="text-align:center">Download any receipt as PDF</div>
+      </div>
+      <div class="s-nav"><span>Home</span><span>Classes</span><span>Lessons</span><span>Results</span><span class="on">Fees</span></div>
+    </div></div>
+  </div>
+
+  <div class="grid g-3 mt">
+    <div class="card"><h3>Students can</h3><p class="muted small">Join live classes, watch recordings, study lessons, submit homework and speaking recordings, take quizzes and mock tests, see results and attendance, pay fees and download receipts and certificates.</p></div>
+    <div class="card"><h3>Guardians can <span class="scope-pill scope-opt">Optional</span></h3><p class="muted small">See attendance, results, teacher remarks and fee status for their child, get absence and payment alerts, and pay online. Popular for Kids English.</p></div>
+    <div class="card"><h3>Works on</h3><p class="muted small">Any phone, tablet or computer browser. Fast on slow mobile data. Installable to the home screen. Optional native Android and iOS apps.</p></div>
+  </div>
+
+</div></main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

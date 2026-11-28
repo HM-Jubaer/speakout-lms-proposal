@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online Classroom · Speakout LMS</title>
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app" data-page="classroom" data-role="Teacher" data-user="TA">
+<main class="main"><div class="content">
+
+  <div class="page-head">
+    <div>
+      <div class="eyebrow">Online classroom</div>
+      <h1>Live classes, recordings and homework</h1>
+      <p>Online students get the same course as campus students: live classes, recordings to rewatch, materials and assignments.</p>
+    </div>
+    <div class="actions"><span class="btn btn-ghost">Schedule class</span><span class="btn btn-primary">Start live class</span></div>
+  </div>
+
+  <div class="grid g-2-1">
+    <div class="card" style="padding:0;overflow:hidden">
+      <div style="background:var(--navy);aspect-ratio:16/8;position:relative;display:grid;place-items:center;color:#fff">
+        <div style="text-align:center">
+          <div class="avatar blue" style="width:84px;height:84px;font-size:28px;margin:0 auto">TA</div>
+          <p style="margin-top:12px;font-weight:600">Tanvir Ahmed is presenting · Speaking Part 2 cue cards</p>
+        </div>
+        <span class="badge b-red" style="position:absolute;top:14px;left:14px;background:var(--red);color:#fff">LIVE · 00:42:18</span>
+        <span class="badge b-gray plain" style="position:absolute;top:14px;right:14px">28 of 30 joined</span>
+        <div style="position:absolute;bottom:14px;left:14px;right:14px;display:flex;gap:8px;flex-wrap:wrap">
+          <span class="avatar sm red">MI</span><span class="avatar sm gold">SA</span><span class="avatar sm coral">AH</span><span class="avatar sm">NR</span><span class="avatar sm blue">+24</span>
+        </div>
+      </div>
+      <div style="padding:16px 20px" class="row between wrap">
+        <div><b style="color:var(--navy)">SE-11 · Spoken English B1</b><div class="small muted">Runs through Zoom or Google Meet. The recording is saved to the lesson automatically.</div></div>
+        <div class="row"><span class="btn btn-ghost btn-sm">Breakout rooms</span><span class="btn btn-ghost btn-sm">Poll</span><span class="btn btn-primary btn-sm">End class</span></div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Upcoming live classes</h2>
+      <div class="list">
+        <div class="list-item"><span class="badge b-blue plain">Today 6:30</span><div class="grow"><b>BE-03 · Meeting language</b><span class="sub">Sadia Karim · Google Meet</span></div></div>
+        <div class="list-item"><span class="badge b-blue plain">Sun 9:00</span><div class="grow"><b>SE-11 · Telling stories</b><span class="sub">Tanvir Ahmed · Zoom</span></div></div>
+        <div class="list-item"><span class="badge b-gold plain">Sun 11:00</span><div class="grow"><b>IG-09 · Hybrid · Letter writing</b><span class="sub">Room 2 + live stream</span></div></div>
+        <div class="list-item"><span class="badge b-blue plain">Mon 7:00</span><div class="grow"><b>Speaking club (open)</b><span class="sub">All online students · 45 min</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid g-3 mt">
+    <div class="card">
+      <div class="card-head"><h2>Recordings</h2><span class="small muted">Auto saved</span></div>
+      <div class="list">
+        <div class="list-item"><span class="kpi-icon ic-red">▶</span><div class="grow"><b>Describing a person</b><span class="sub">SE-11 · 58 min · 24 views</span></div></div>
+        <div class="list-item"><span class="kpi-icon ic-red">▶</span><div class="grow"><b>Writing Task 1: line graphs</b><span class="sub">IA-24 · 72 min · 31 views</span></div></div>
+        <div class="list-item"><span class="kpi-icon ic-red">▶</span><div class="grow"><b>Formal letters</b><span class="sub">IG-09 · 64 min · 17 views</span></div></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2>Assignments to check</h2><span class="badge b-gold">19</span></div>
+      <div class="list">
+        <div class="list-item"><div class="grow"><b>Task 2 essay · Technology</b><span class="sub">IA-24 · 14 of 22 submitted</span></div><span class="btn btn-ghost btn-sm">Grade</span></div>
+        <div class="list-item"><div class="grow"><b>Speaking recording · Cue card 4</b><span class="sub">SE-11 · 26 audio files</span></div><span class="btn btn-ghost btn-sm">Listen</span></div>
+        <div class="list-item"><div class="grow"><b>Formal letter · Complaint</b><span class="sub">IG-09 · 11 of 18</span></div><span class="btn btn-ghost btn-sm">Grade</span></div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Discussion board</h2>
+      <div class="list">
+        <div class="list-item"><div class="avatar sm blue">MI</div><div class="grow"><b>Mahiya Islam</b><span class="sub">Can someone share tips for Part 3 answers?</span></div><span class="small muted">4 replies</span></div>
+        <div class="list-item"><div class="avatar sm">TA</div><div class="grow"><b>Tanvir Ahmed · Teacher</b><span class="sub">Pinned: vocabulary list for this week</span></div><span class="badge b-red plain">Pinned</span></div>
+        <div class="list-item"><div class="avatar sm coral">AH</div><div class="grow"><b>Arif Hasan</b><span class="sub">Missed Tuesday, is the recording up?</span></div><span class="small muted">1 reply</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="notice gold mt"><b>Optional upgrade:</b>&nbsp;a built-in Speakout video classroom (no Zoom or Meet account needed), and AI speaking practice that scores pronunciation and fluency between classes.</div>
+
+</div></main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

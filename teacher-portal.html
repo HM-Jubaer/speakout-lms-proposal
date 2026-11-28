@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teacher View · Speakout LMS</title>
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app" data-page="teacher-portal" data-role="Teacher" data-user="FH">
+<main class="main"><div class="content">
+
+  <div class="page-head">
+    <div>
+      <div class="eyebrow">Teacher portal</div>
+      <h1>Good morning, Farzana</h1>
+      <p>A teacher only sees their own batches, students and tasks. Nothing about money except their own pay slip.</p>
+    </div>
+    <div class="actions"><span class="btn btn-ghost">My pay slips</span><a class="btn btn-primary" href="attendance.html">Take attendance</a></div>
+  </div>
+
+  <div class="grid g-4">
+    <div class="card kpi"><div class="label">Classes today</div><div class="value">3</div><div class="delta muted">First at 9:00, Room 3</div></div>
+    <div class="card kpi"><div class="label">My students</div><div class="value">58</div><div class="delta muted">3 batches</div></div>
+    <div class="card kpi"><div class="label">To grade</div><div class="value">14</div><div class="delta down">Task 2 essays, IA-24</div></div>
+    <div class="card kpi"><div class="label">My rating</div><div class="value">4.9</div><div class="delta up">From 212 students</div></div>
+  </div>
+
+  <div class="grid g-2-1 mt">
+    <div class="card">
+      <h2>Today</h2>
+      <div class="list">
+        <div class="list-item"><span class="badge b-red plain">9:00</span><div class="grow"><b>IA-24 · Reading: matching headings</b><span class="sub">Room 3 · 22 students · lesson 3.2 ready</span></div><span class="btn btn-primary btn-sm">Start</span></div>
+        <div class="list-item"><span class="badge b-gold plain">11:00</span><div class="grow"><b>IG-09 · Letter writing (hybrid)</b><span class="sub">Room 2 + 6 online · stream link ready</span></div><span class="btn btn-ghost btn-sm">Open</span></div>
+        <div class="list-item"><span class="badge b-red plain">6:30</span><div class="grow"><b>Mock test invigilation</b><span class="sub">Hall · 38 candidates</span></div><span class="btn btn-ghost btn-sm">Seat plan</span></div>
+      </div>
+      <div class="divider"></div>
+      <h3>After class</h3>
+      <div class="grid g-3">
+        <div class="empty-note">Mark attendance</div><div class="empty-note">Log topic covered</div><div class="empty-note">Assign homework</div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Students needing help</h2>
+      <div class="list">
+        <div class="list-item"><div class="avatar sm">JK</div><div class="grow"><b>Jannatul Kubra</b><span class="sub">Attendance 61% · Writing 5.0</span></div><span class="badge b-coral">At risk</span></div>
+        <div class="list-item"><div class="avatar sm gold">SC</div><div class="grow"><b>Sabbir Chowdhury</b><span class="sub">2 homeworks missing</span></div><span class="badge b-gold">Watch</span></div>
+        <div class="list-item"><div class="avatar sm blue">FY</div><div class="grow"><b>Farhana Yasmin</b><span class="sub">Late 3 times this month</span></div><span class="badge b-gold">Watch</span></div>
+      </div>
+      <span class="btn btn-ghost btn-sm mt">Add remark for counsellor</span>
+    </div>
+  </div>
+
+</div></main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Messages and Notices · Speakout LMS</title>
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app" data-page="communication" data-role="Admin" data-user="AD">
+<main class="main"><div class="content">
+
+  <div class="page-head">
+    <div>
+      <div class="eyebrow">Messages and notices</div>
+      <h1>Reach the right students, guardians or staff</h1>
+      <p>SMS, email, in-app notices and push notifications, with ready templates and automatic triggers.</p>
+    </div>
+    <div class="actions"><span class="btn btn-ghost">Templates</span><span class="btn btn-primary">+ New message</span></div>
+  </div>
+
+  <div class="grid g-4">
+    <div class="card kpi"><div class="label">SMS sent this month</div><div class="value">6,420</div><div class="delta muted">78% automatic</div></div>
+    <div class="card kpi"><div class="label">Notices published</div><div class="value">24</div><div class="delta muted">Read by 91% in the app</div></div>
+    <div class="card kpi"><div class="label">Fee reminders</div><div class="value">412</div><div class="delta up">63% paid within 3 days</div></div>
+    <div class="card kpi"><div class="label">SMS balance</div><div class="value">8,900</div><div class="delta muted">Top up from settings</div></div>
+  </div>
+
+  <div class="grid g-2-1 mt">
+    <div class="card">
+      <h2>Compose</h2>
+      <div class="field"><label>Send to</label>
+        <div class="chips" data-single><span class="chip">Everyone</span><span class="chip on">A batch</span><span class="chip">A course</span><span class="chip">Students with dues</span><span class="chip">Guardians</span><span class="chip">Teachers</span></div>
+      </div>
+      <div class="grid g-2">
+        <div class="field"><label>Batch</label><select class="input"><option>IA-24 · IELTS Academic (22 students)</option></select></div>
+        <div class="field"><label>Channel</label><select class="input"><option>SMS + app notification</option><option>Email</option><option>App only</option></select></div>
+      </div>
+      <div class="field"><label>Message</label><textarea class="input">Dear {student_name}, tomorrow's IA-24 class moves to Room 5 at the same time (9:00 am). Speakout</textarea></div>
+      <div class="row between wrap"><span class="small muted">1 SMS per student · 22 recipients · placeholders fill in automatically</span><div class="row"><span class="btn btn-ghost">Schedule</span><span class="btn btn-primary">Send now</span></div></div>
+    </div>
+    <div class="card">
+      <h2>Automatic messages</h2>
+      <div class="list">
+        <div class="list-item"><div class="grow"><b>Absent from class</b><span class="sub">To guardian, same day</span></div><span class="badge b-blue">On</span></div>
+        <div class="list-item"><div class="grow"><b>Fee due reminder</b><span class="sub">3 days before, on the day, after</span></div><span class="badge b-blue">On</span></div>
+        <div class="list-item"><div class="grow"><b>Class reminder</b><span class="sub">1 hour before online classes</span></div><span class="badge b-blue">On</span></div>
+        <div class="list-item"><div class="grow"><b>Result published</b><span class="sub">After every mock test</span></div><span class="badge b-blue">On</span></div>
+        <div class="list-item"><div class="grow"><b>Birthday wish</b><span class="sub">8:00 am on the day</span></div><span class="badge b-gray">Off</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card flush mt">
+    <div class="card-head"><h2>Notice board</h2><span class="btn btn-ghost btn-sm">+ Post notice</span></div>
+    <div class="table-wrap mt"><table class="table">
+      <thead><tr><th>Notice</th><th>Audience</th><th>Posted</th><th>Read</th></tr></thead>
+      <tbody>
+        <tr><td><b>Victory Day holiday, 16 December</b></td><td>Everyone</td><td>27 Nov</td><td><div class="progress blue" style="width:120px"><i style="width:94%"></i></div></td></tr>
+        <tr><td><b>Free IELTS mock test for all IELTS students, 6 Dec</b></td><td>IELTS courses</td><td>25 Nov</td><td><div class="progress blue" style="width:120px"><i style="width:88%"></i></div></td></tr>
+        <tr><td><b>New winter batches open for registration</b></td><td>Leads and alumni</td><td>20 Nov</td><td><div class="progress blue" style="width:120px"><i style="width:61%"></i></div></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+
+  <div class="notice gold mt"><b>Optional upgrade:</b>&nbsp;WhatsApp Business messages for reminders, results and a chatbot that answers common admission questions.</div>
+
+</div></main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

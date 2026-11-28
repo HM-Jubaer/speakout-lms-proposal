@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speakout Style Guide</title>
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="app.css">
+<style>
+  body { background: #fff; }
+  .wrap-x { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  .sg-head { border-bottom: 1px solid var(--border); position: sticky; top: 0; background: rgba(255,255,255,.95); backdrop-filter: blur(8px); z-index: 10; }
+  .sg-head .wrap-x { height: 64px; display: flex; align-items: center; gap: 16px; }
+  .sg-head img { height: 22px; width: auto; }
+  .sg-head .sep { width: 1px; height: 24px; background: var(--navy); }
+  .sg-head .t { font-size: 10px; font-weight: 700; letter-spacing: .08em; line-height: 1.1; color: var(--navy); }
+  .sg-head nav { margin-left: auto; display: flex; gap: 18px; font-weight: 600; font-size: 13px; }
+  .sg-head nav a { color: var(--navy); }
+  .sg-sec { padding: 64px 0; border-bottom: 1px solid var(--border); }
+  .sg-sec h2 { font-size: 28px; letter-spacing: -.02em; }
+  .sg-sec > .wrap-x > p.muted { max-width: 680px; font-size: 15px; }
+  .logo-tile { border-radius: 14px; aspect-ratio: 16/8; display: grid; place-items: center; padding: 28px; border: 1px solid var(--border); }
+  .logo-tile img { max-height: 70%; width: auto; max-width: 85%; }
+  .cap { font-size: 12.5px; margin-top: 8px; color: var(--muted); }
+  .cap b { color: var(--navy); }
+  .swatch { border-radius: 14px; overflow: hidden; border: 1px solid var(--border); }
+  .swatch .c { height: 110px; }
+  .swatch .i { padding: 12px 14px; font-size: 12.5px; }
+  .swatch .i b { display: block; color: var(--navy); font-size: 14px; }
+  .swatch .i code { font-family: var(--font); font-weight: 600; color: var(--text); }
+  .grp { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--navy); margin: 30px 0 12px; }
+  .type-row { display: grid; grid-template-columns: 180px 1fr; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--border); align-items: baseline; }
+  .type-row .meta { font-size: 12px; color: var(--muted); }
+  .clear { position: relative; border: 1px dashed var(--red); padding: 34px; border-radius: 6px; display: inline-block; background: var(--n-50); }
+  .clear img { height: 60px; width: auto; }
+  .dd { border-radius: 14px; padding: 18px; }
+  .dd.do { background: var(--blue-soft); }
+  .dd.dont { background: var(--coral-soft); }
+  .dd h3 { margin-bottom: 8px; }
+  .dd ul { margin: 0; padding-left: 18px; font-size: 13.5px; }
+  @media (max-width: 760px) { .sg-head nav { display: none; } .type-row { grid-template-columns: 1fr; gap: 4px; } }
+</style>
+</head>
+<body>
+
+<header class="sg-head"><div class="wrap-x">
+  <a href="index.html"><img src="logo-wordmark.svg" alt="Speakout"></a><span class="sep"></span><span class="t">STYLE<br>GUIDE</span>
+  <nav><a href="#logo">Logo</a><a href="#color">Colour</a><a href="#type">Type</a><a href="#ui">Components</a><a href="index.html">Proposal</a></nav>
+</div></header>
+
+<section class="sg-sec" style="background:var(--n-50)"><div class="wrap-x">
+  <div class="eyebrow">Speakout · A Center for English Studies</div>
+  <h1 style="font-size:44px;letter-spacing:-.03em;max-width:760px">Brand and interface style guide for the Speakout LMS</h1>
+  <p class="muted" style="font-size:16px;max-width:680px">Built from the official Speakout logo and colour palette. Every screen in the system uses these logos, colours, type and components.</p>
+</div></section>
+
+<section class="sg-sec" id="logo"><div class="wrap-x">
+  <div class="eyebrow">01</div><h2>Logo</h2>
+  <p class="muted">The wordmark carries the speaker inside the S and the graduation cap and bookmark inside the O. Use the full lockup with the tagline where space allows, and the wordmark alone in tight spaces such as the app sidebar.</p>
+  <div class="grid g-3 mt">
+    <div><div class="logo-tile" style="background:var(--n-50)"><img src="logo-lockup.svg" alt="Primary lockup"></div><div class="cap"><b>Primary.</b> Red wordmark, navy tagline, on light</div></div>
+    <div><div class="logo-tile" style="background:var(--n-50)"><img src="logo-lockup-navy.svg" alt="Navy lockup"></div><div class="cap"><b>One colour navy.</b> Documents, receipts</div></div>
+    <div><div class="logo-tile" style="background:var(--n-900)"><img src="logo-lockup-white.svg" alt="White lockup"></div><div class="cap"><b>Reversed.</b> On navy or dark surfaces</div></div>
+    <div><div class="logo-tile" style="background:linear-gradient(135deg,var(--coral),var(--red) 50%,var(--red-deep))"><img src="logo-lockup-white.svg" alt="White on red"></div><div class="cap"><b>On brand red gradient.</b> Campaigns, banners</div></div>
+    <div><div class="logo-tile" style="background:linear-gradient(135deg,var(--blue),var(--navy) 60%,var(--n-900))"><img src="logo-lockup-white.svg" alt="White on blue"></div><div class="cap"><b>On blue gradient.</b> Hero areas, slides</div></div>
+    <div><div class="logo-tile" style="background:var(--navy)"><img src="logo-wordmark-white.svg" alt="Wordmark white" style="max-height:40%"></div><div class="cap"><b>Wordmark only.</b> App sidebar, favicons, small sizes</div></div>
+  </div>
+  <div class="grid g-2 mt" style="margin-top:28px;align-items:center">
+    <div><h3>Clear space and minimum size</h3><p class="muted">Keep clear space around the logo equal to the height of the tagline letters times two. Do not show the wordmark smaller than 16px tall on screen, or the full lockup smaller than 32px tall.</p></div>
+    <div><span class="clear"><img src="logo-lockup.svg" alt=""></span></div>
+  </div>
+</div></section>
+
+<section class="sg-sec" id="color" style="background:var(--n-50)"><div class="wrap-x">
+  <div class="eyebrow">02</div><h2>Colour</h2>
+  <p class="muted">Exact values from the official palette. Red leads, navy carries structure, accents mark status and highlights.</p>
+  <div class="grp">Core brand palette</div>
+  <div class="grid g-3">
+    <div class="swatch"><div class="c" style="background:#0B1938"></div><div class="i"><b>Speakout Navy</b><code>#0B1938</code><br><span class="muted">Sidebar, headings, primary text on light</span></div></div>
+    <div class="swatch"><div class="c" style="background:#C81926"></div><div class="i"><b>Speakout Red</b><code>#C81926</code><br><span class="muted">Logo, primary buttons, active states</span></div></div>
+    <div class="swatch"><div class="c" style="background:#8A111D"></div><div class="i"><b>Deep Red</b><code>#8A111D</code><br><span class="muted">Hover and pressed states, gradients</span></div></div>
+  </div>
+  <div class="grp">Extended accent and functional palette</div>
+  <div class="grid g-3">
+    <div class="swatch"><div class="c" style="background:#F23847"></div><div class="i"><b>Coral</b><code>#F23847</code><br><span class="muted">Overdue, at risk, errors, gradient start</span></div></div>
+    <div class="swatch"><div class="c" style="background:#1B4596"></div><div class="i"><b>Royal Blue</b><code>#1B4596</code><br><span class="muted">Paid, active, success, online mode, links</span></div></div>
+    <div class="swatch"><div class="c" style="background:#F4B41A"></div><div class="i"><b>Gold</b><code>#F4B41A</code><br><span class="muted">Pending, due soon, hybrid mode, highlights</span></div></div>
+  </div>
+  <div class="grp">Neutral and surface scale</div>
+  <div class="grid g-4" style="grid-template-columns:repeat(5,minmax(0,1fr))">
+    <div class="swatch"><div class="c" style="background:#F4F6F9"></div><div class="i"><b>Light</b><code>#F4F6F9</code></div></div>
+    <div class="swatch"><div class="c" style="background:#DCE1E8"></div><div class="i"><b>Watermark</b><code>#DCE1E8</code></div></div>
+    <div class="swatch"><div class="c" style="background:#5A657D"></div><div class="i"><b>Slate</b><code>#5A657D</code></div></div>
+    <div class="swatch"><div class="c" style="background:#121826"></div><div class="i"><b>Ink</b><code>#121826</code></div></div>
+    <div class="swatch"><div class="c" style="background:#060E21"></div><div class="i"><b>Midnight</b><code>#060E21</code></div></div>
+  </div>
+  <div class="grp">Status colours in the system</div>
+  <div class="row wrap" style="gap:10px"><span class="badge b-blue">Paid / Active / Present</span><span class="badge b-gold">Pending / Due soon / Late</span><span class="badge b-coral">Overdue / At risk / Absent</span><span class="badge b-red">Brand / Live</span><span class="badge b-navy">Neutral info</span><span class="badge b-gray">Inactive</span></div>
+  <div class="grp">Batch modes</div>
+  <div class="row wrap" style="gap:10px"><div class="slot phy" style="width:160px"><b>On campus</b>Red</div><div class="slot onl" style="width:160px"><b>Online</b>Royal Blue</div><div class="slot hyb" style="width:160px"><b>Hybrid</b>Gold</div></div>
+</div></section>
+
+<section class="sg-sec" id="type"><div class="wrap-x">
+  <div class="eyebrow">03</div><h2>Typography</h2>
+  <p class="muted">DM Sans for everything: headings, interface and body. It matches the geometric labels in the brand palette document and stays readable at small sizes on phones.</p>
+  <div class="mt">
+    <div class="type-row"><div class="meta">Display · 44 / ExtraBold</div><div style="font-size:44px;font-weight:800;color:var(--navy);letter-spacing:-.03em;line-height:1.1">Speak with confidence</div></div>
+    <div class="type-row"><div class="meta">H1 · 26 / ExtraBold</div><div style="font-size:26px;font-weight:800;color:var(--navy)">Good morning, Director</div></div>
+    <div class="type-row"><div class="meta">H2 · 18 / Bold</div><div style="font-size:18px;font-weight:700;color:var(--navy)">Fee collection vs expenses</div></div>
+    <div class="type-row"><div class="meta">KPI · 28 / ExtraBold</div><div style="font-size:28px;font-weight:800;color:var(--navy)">৳ 18.4L · 1,284</div></div>
+    <div class="type-row"><div class="meta">Body · 14 / Regular</div><div>Every walk-in, phone call, Facebook message and website form lands here, and nobody gets forgotten.</div></div>
+    <div class="type-row"><div class="meta">Label · 11 / Bold caps</div><div class="eyebrow">Admissions and leads</div></div>
+  </div>
+</div></section>
+
+<section class="sg-sec" id="ui" style="background:var(--n-50)"><div class="wrap-x">
+  <div class="eyebrow">04</div><h2>Components</h2>
+  <p class="muted">Rounded corners echo the soft corners of the wordmark letters. Cards sit on the light surface with a watermark border.</p>
+  <div class="grid g-2 mt">
+    <div class="card"><h3>Buttons</h3><div class="row wrap" style="gap:10px"><span class="btn btn-primary">Primary action</span><span class="btn btn-navy">Secondary</span><span class="btn btn-ghost">Ghost</span><span class="btn btn-primary btn-sm">Small</span></div>
+      <h3 class="mt">Chips and tabs</h3><div class="chips"><span class="chip on">Selected</span><span class="chip">Option</span><span class="chip">Option</span></div>
+      <div class="tabs mt" style="margin-bottom:0"><span class="tab active">Active tab</span><span class="tab">Tab</span><span class="tab">Tab</span></div></div>
+    <div class="card"><h3>Form fields</h3><div class="field"><label>Student name</label><input class="input" placeholder="Type a name"></div><div class="field"><label>Course</label><select class="input"><option>IELTS Academic</option></select></div></div>
+    <div class="card kpi"><div class="label"><span class="kpi-icon ic-red">৳</span>KPI card</div><div class="value">৳ 18.4L</div><div class="delta up">+9% vs last month</div><div class="progress mt"><i style="width:82%"></i></div></div>
+    <div class="card flush"><div class="card-head"><h3>Table</h3></div><div class="table-wrap mt"><table class="table"><thead><tr><th>Student</th><th>Status</th><th class="num">Amount</th></tr></thead><tbody><tr><td><div class="person"><div class="avatar sm red">RA</div><div><b>Rafiul Alam</b><span>SO-2611</span></div></div></td><td><span class="badge b-blue">Paid</span></td><td class="num">৳ 9,000</td></tr><tr><td><div class="person"><div class="avatar sm">JK</div><div><b>Jannatul Kubra</b><span>SO-2541</span></div></div></td><td><span class="badge b-coral">Overdue</span></td><td class="num">৳ 4,000</td></tr></tbody></table></div></div>
+  </div>
+  <div class="grid g-2 mt" style="margin-top:28px">
+    <div class="dd do"><h3>Do</h3><ul><li>Use red for the single most important action on a screen</li><li>Keep navy for structure: sidebar, headings, key numbers</li><li>Use blue, gold and coral only to mean status</li><li>Show money in ৳ with lakh grouping</li></ul></div>
+    <div class="dd dont"><h3>Don't</h3><ul><li>Recolour, stretch or redraw the logo</li><li>Put the red logo on the red or coral backgrounds</li><li>Use more than one red button in the same card</li><li>Add colours outside this palette</li></ul></div>
+  </div>
+</div></section>
+
+<footer style="padding:32px 0;background:var(--n-900);color:#8D97AB;font-size:13px"><div class="wrap-x row between wrap"><img src="logo-lockup-white.svg" alt="Speakout" style="height:34px;width:auto"><span>Style guide v1 · Speakout LMS proposal</span></div></footer>
+</body>
+</html>

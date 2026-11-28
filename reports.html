@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reports and Analytics · Speakout LMS</title>
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app" data-page="reports" data-role="Director" data-user="SD">
+<main class="main"><div class="content">
+
+  <div class="page-head">
+    <div>
+      <div class="eyebrow">Reports and analytics</div>
+      <h1>Know what is working</h1>
+      <p>Ready reports for admissions, academics, attendance and money. Filter by branch, course, batch or date, then export to Excel or PDF.</p>
+    </div>
+    <div class="actions"><div class="chips" data-single><span class="chip">This month</span><span class="chip on">This year</span><span class="chip">Custom</span></div></div>
+  </div>
+
+  <div class="grid g-2">
+    <div class="card">
+      <div class="card-head"><h2>New enrolments per month</h2></div>
+      <div class="bars" id="enr"></div>
+      <div class="legend mt"><span><i style="background:var(--red)"></i>On campus</span><span><i style="background:var(--blue)"></i>Online</span><span><i style="background:var(--gold)"></i>Hybrid</span></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2>Where students come from</h2></div>
+      <div class="hbar"><span>Facebook ads</span><div class="progress"><i style="width:84%"></i></div><b>38%</b></div>
+      <div class="hbar"><span>Referral</span><div class="progress navy"><i style="width:52%"></i></div><b>23%</b></div>
+      <div class="hbar"><span>Walk-in</span><div class="progress blue"><i style="width:38%"></i></div><b>17%</b></div>
+      <div class="hbar"><span>Website / Google</span><div class="progress gold"><i style="width:31%"></i></div><b>14%</b></div>
+      <div class="hbar"><span>Seminars</span><div class="progress"><i style="width:18%;background:var(--n-500)"></i></div><b>8%</b></div>
+      <div class="divider"></div>
+      <div class="row between"><span class="muted">Cost per enrolment (Facebook)</span><b>৳ 610</b></div>
+    </div>
+  </div>
+
+  <div class="grid g-3 mt">
+    <div class="card kpi"><div class="label">Course completion rate</div><div class="value">91%</div><div class="delta up">+3% vs last year</div></div>
+    <div class="card kpi"><div class="label">Students who re-enrol</div><div class="value">34%</div><div class="delta muted">Mostly Spoken English to IELTS</div></div>
+    <div class="card kpi"><div class="label">Average real IELTS band (reported)</div><div class="value">6.8</div><div class="delta muted">From 142 students who shared results</div></div>
+  </div>
+
+  <div class="card flush mt">
+    <div class="card-head"><h2>Report library</h2><span class="small muted">One click, any date range</span></div>
+    <div class="table-wrap mt"><table class="table">
+      <thead><tr><th>Report</th><th>Area</th><th>Who sees it</th><th></th></tr></thead>
+      <tbody>
+        <tr><td><b>Daily collection and cash closing</b></td><td><span class="badge b-gold plain">Finance</span></td><td>Accounts, Director</td><td class="num"><span class="btn btn-ghost btn-sm">Excel</span> <span class="btn btn-ghost btn-sm">PDF</span></td></tr>
+        <tr><td><b>Dues and defaulters</b></td><td><span class="badge b-gold plain">Finance</span></td><td>Accounts, Director</td><td class="num"><span class="btn btn-ghost btn-sm">Excel</span> <span class="btn btn-ghost btn-sm">PDF</span></td></tr>
+        <tr><td><b>Lead source and conversion</b></td><td><span class="badge b-red plain">Admissions</span></td><td>Admissions, Director</td><td class="num"><span class="btn btn-ghost btn-sm">Excel</span> <span class="btn btn-ghost btn-sm">PDF</span></td></tr>
+        <tr><td><b>Batch-wise attendance</b></td><td><span class="badge b-blue plain">Academic</span></td><td>Coordinator, Teachers</td><td class="num"><span class="btn btn-ghost btn-sm">Excel</span> <span class="btn btn-ghost btn-sm">PDF</span></td></tr>
+        <tr><td><b>Mock test band trends</b></td><td><span class="badge b-blue plain">Academic</span></td><td>Academic head</td><td class="num"><span class="btn btn-ghost btn-sm">Excel</span> <span class="btn btn-ghost btn-sm">PDF</span></td></tr>
+        <tr><td><b>Teacher workload and ratings</b></td><td><span class="badge b-navy plain">HR</span></td><td>Director</td><td class="num"><span class="btn btn-ghost btn-sm">Excel</span> <span class="btn btn-ghost btn-sm">PDF</span></td></tr>
+        <tr><td><b>Monthly profit and loss</b></td><td><span class="badge b-gold plain">Finance</span></td><td>Director only</td><td class="num"><span class="btn btn-ghost btn-sm">Excel</span> <span class="btn btn-ghost btn-sm">PDF</span></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+
+</div></main>
+</div>
+<script src="app.js"></script>
+<script>
+  const m=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov'],c=[48,52,61,44,40,58,66,63,72,60,50],o=[18,20,24,22,21,27,30,31,34,30,26],h=[4,5,6,6,5,8,9,8,10,9,10];
+  document.getElementById('enr').innerHTML=m.map((x,i)=>{const t=c[i]+o[i]+h[i];return `<div class="bar" title="${x}: ${t}"><div class="stack" style="height:${t/120*100}%"><i style="height:${c[i]/t*100}%;background:var(--red)"></i><i style="height:${o[i]/t*100}%;background:var(--blue)"></i><i style="flex:1;background:var(--gold)"></i></div><small>${x}</small></div>`}).join('');
+</script>
+</body>
+</html>

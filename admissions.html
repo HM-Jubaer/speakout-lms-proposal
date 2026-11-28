@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admissions · Speakout LMS</title>
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app" data-page="admissions" data-role="Admission officer" data-user="AO">
+<main class="main"><div class="content">
+
+  <div class="page-head">
+    <div>
+      <div class="eyebrow">Admissions and leads</div>
+      <h1>From first enquiry to a seat in class</h1>
+      <p>Every walk-in, phone call, Facebook message and website form lands here, and nobody gets forgotten.</p>
+    </div>
+    <div class="actions"><span class="btn btn-ghost">Import leads (Excel)</span><a class="btn btn-primary" href="#new">+ New enquiry</a></div>
+  </div>
+
+  <div class="grid g-4">
+    <div class="card kpi"><div class="label">New enquiries (this week)</div><div class="value">78</div><div class="delta up">+14% vs last week</div></div>
+    <div class="card kpi"><div class="label">Follow ups due today</div><div class="value">23</div><div class="delta down">5 overdue</div></div>
+    <div class="card kpi"><div class="label">Placement tests booked</div><div class="value">31</div><div class="delta muted">Online and on campus</div></div>
+    <div class="card kpi"><div class="label">Enrolled this month</div><div class="value">86</div><div class="delta up">26.5% conversion</div></div>
+  </div>
+
+  <div class="card mt">
+    <div class="card-head"><h2>Lead pipeline</h2><div class="chips" data-single><span class="chip on">All sources</span><span class="chip">Walk-in</span><span class="chip">Facebook</span><span class="chip">Website</span><span class="chip">Phone</span><span class="chip">Referral</span></div></div>
+    <div class="kanban">
+      <div class="kcol"><h3>New enquiry <span>42</span></h3>
+        <div class="kcard"><b>Ayesha Siddika</b><span class="small muted">IELTS Academic · wants evening batch</span><div class="meta"><span class="badge b-navy plain">Facebook</span><span>2h ago</span></div></div>
+        <div class="kcard"><b>Imran Hossain</b><span class="small muted">Spoken English · job interview prep</span><div class="meta"><span class="badge b-navy plain">Walk-in</span><span>Today</span></div></div>
+        <div class="kcard"><b>Parent of Arisha (9)</b><span class="small muted">Kids English · weekend</span><div class="meta"><span class="badge b-navy plain">Phone</span><span>Today</span></div></div>
+      </div>
+      <div class="kcol"><h3>Counselled <span>27</span></h3>
+        <div class="kcard"><b>Nafis Rahman</b><span class="small muted">IELTS General · target band 7</span><div class="meta"><span class="badge b-gold">Call back 5 pm</span><span class="avatar sm">AO</span></div></div>
+        <div class="kcard"><b>Sumaiya Akter</b><span class="small muted">Online Spoken English · Dhaka</span><div class="meta"><span class="badge b-navy plain">Website</span><span class="avatar sm blue">MK</span></div></div>
+      </div>
+      <div class="kcol"><h3>Placement test <span>31</span></h3>
+        <div class="kcard"><b>Rakibul Islam</b><span class="small muted">Test: Sun 11:00 · on campus</span><div class="meta"><span class="badge b-blue">Booked</span><span class="avatar sm">AO</span></div></div>
+        <div class="kcard"><b>Farhana Yasmin</b><span class="small muted">Result: B1 (Intermediate)</span><div class="meta"><span class="badge b-blue">Done</span><span>Suggest IELTS Foundation</span></div></div>
+      </div>
+      <div class="kcol"><h3>Fee pending <span>12</span></h3>
+        <div class="kcard"><b>Mehedi Hasan</b><span class="small muted">IA-27 · seat held until Monday</span><div class="meta"><span class="badge b-gold">Payment link sent</span><span>bKash</span></div></div>
+      </div>
+      <div class="kcol"><h3>Enrolled <span>86</span></h3>
+        <div class="kcard"><b>Rafiul Alam</b><span class="small muted">IELTS Academic · IA-24 · on campus</span><div class="meta"><span class="badge b-blue">ID SO-2611</span><span>Welcome SMS sent</span></div></div>
+        <div class="kcard"><b>Mahiya Islam</b><span class="small muted">Spoken English · SE-11 · online</span><div class="meta"><span class="badge b-blue">ID SO-2598</span><span>LMS login sent</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid g-2-1 mt" id="new">
+    <div class="card">
+      <div class="card-head"><h2>New admission</h2><span class="small muted">Step 3 of 5</span></div>
+      <div class="steps">
+        <div class="step done"><div class="dot">1</div><b>Student details</b><span>Contact, guardian</span></div>
+        <div class="step done"><div class="dot">2</div><b>Placement test</b><span>Level: B1</span></div>
+        <div class="step now"><div class="dot">3</div><b>Course and batch</b><span>Mode and time</span></div>
+        <div class="step"><div class="dot">4</div><b>Fee plan</b><span>Full or instalments</span></div>
+        <div class="step"><div class="dot">5</div><b>Confirm</b><span>ID card, login</span></div>
+      </div>
+      <div class="divider"></div>
+      <div class="grid g-2">
+        <div class="field"><label>Course</label><select class="input"><option>IELTS Academic (12 weeks)</option><option>IELTS General</option><option>Spoken English</option><option>Kids English</option></select></div>
+        <div class="field"><label>Level from placement test</label><input class="input" value="B1 · Intermediate"></div>
+      </div>
+      <div class="field"><label>How will the student attend?</label>
+        <div class="radio-cards">
+          <div class="radio-card on"><b>On campus</b><span class="small muted">Physical class in Chattogram</span></div>
+          <div class="radio-card"><b>Online</b><span class="small muted">Live classes and LMS from anywhere</span></div>
+          <div class="radio-card"><b>Hybrid</b><span class="small muted">Mix of campus and online days</span></div>
+        </div>
+      </div>
+      <div class="field"><label>Pick a batch</label></div>
+      <div class="table-wrap"><table class="table">
+        <thead><tr><th></th><th>Batch</th><th>Days and time</th><th>Teacher</th><th>Seats</th></tr></thead>
+        <tbody>
+          <tr><td><input type="radio" name="b"></td><td><b>IA-24</b></td><td>Sat Mon Wed · 9:00 to 10:30</td><td>Farzana Haque</td><td><span class="badge b-gold">2 left</span></td></tr>
+          <tr><td><input type="radio" name="b" checked></td><td><b>IA-28</b></td><td>Sun Tue Thu · 6:30 to 8:00 pm</td><td>Tanvir Ahmed</td><td><span class="badge b-blue">11 left</span></td></tr>
+          <tr><td><input type="radio" name="b"></td><td><b>IA-27</b></td><td>Fri · 10:00 to 1:00</td><td>Farzana Haque</td><td><span class="badge b-coral">Full · waitlist</span></td></tr>
+        </tbody>
+      </table></div>
+      <div class="row between mt"><span class="btn btn-ghost">Back</span><span class="btn btn-primary">Continue to fee plan</span></div>
+    </div>
+    <div>
+      <div class="card">
+        <h2>Online admission form</h2>
+        <p class="muted">The same form lives on the Speakout website. Students apply, book a placement test and pay the admission fee by bKash, Nagad or card, without visiting.</p>
+        <div class="field"><label>Full name</label><input class="input" placeholder="Student name"></div>
+        <div class="field"><label>Mobile number</label><input class="input" placeholder="01XXXXXXXXX"></div>
+        <div class="field"><label>Interested in</label><select class="input"><option>IELTS</option><option>Spoken English</option><option>Kids English</option></select></div>
+        <span class="btn btn-primary" style="width:100%;justify-content:center">Apply and book placement test</span>
+      </div>
+      <div class="card mt">
+        <h3>Automatic follow ups</h3>
+        <div class="list">
+          <div class="list-item"><span class="badge b-blue plain">SMS</span><div class="grow small">Thank you message after every enquiry</div></div>
+          <div class="list-item"><span class="badge b-blue plain">Task</span><div class="grow small">Counsellor reminder if no contact in 24 hours</div></div>
+          <div class="list-item"><span class="badge b-blue plain">SMS</span><div class="grow small">Placement test reminder the evening before</div></div>
+          <div class="list-item"><span class="badge b-blue plain">SMS</span><div class="grow small">Welcome message with student ID and app login</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div></main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

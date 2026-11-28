@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speakout LMS Proposal</title>
+<meta name="description" content="A complete learning and institute management system for Speakout, A Center for English Studies.">
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="app.css">
+<style>
+  body { background: #fff; }
+  .wrap-x { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+  .site-head { position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+  .site-head .wrap-x { display: flex; align-items: center; gap: 24px; height: 70px; }
+  .site-head img { height: 34px; width: auto; }
+  .site-head nav { display: flex; gap: 22px; margin-left: auto; font-weight: 600; font-size: 13.5px; }
+  .site-head nav a { color: var(--navy); }
+  .hero { background: var(--navy); color: #fff; position: relative; overflow: hidden; }
+  .hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(800px 400px at 0% 0%, rgba(27,69,150,.65), transparent 60%), radial-gradient(600px 400px at 100% 100%, rgba(200,25,38,.35), transparent 60%); }
+  .hero .wrap-x { position: relative; padding: 84px 24px 90px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+  .hero h1 { color: #fff; font-size: 48px; line-height: 1.05; letter-spacing: -.03em; margin-bottom: 18px; }
+  .hero h1 em { font-style: normal; color: var(--coral); }
+  .hero p.lead { font-size: 17px; color: #C9D0DD; max-width: 560px; }
+  .hero .eyebrow { color: var(--gold); }
+  .hero-shot { background: #fff; border-radius: 16px; padding: 14px; box-shadow: 0 30px 60px rgba(0,0,0,.35); color: var(--text); transform: rotate(-1deg); }
+  .hero-stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; }
+  .hero-stats div { background: var(--n-50); border-radius: 10px; padding: 10px; }
+  .hero-stats b { display: block; font-size: 20px; color: var(--navy); }
+  .hero-stats span { font-size: 11px; color: var(--muted); }
+  section.block { padding: 80px 0; }
+  section.alt { background: var(--n-50); }
+  .sec-head { max-width: 720px; margin-bottom: 36px; }
+  .sec-head h2 { font-size: 32px; letter-spacing: -.02em; }
+  .sec-head p { font-size: 16px; color: var(--muted); }
+  .journey { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; }
+  .journey .j { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 16px 12px; text-align: center; position: relative; }
+  .journey .j .n { width: 30px; height: 30px; border-radius: 50%; background: var(--red); color: #fff; display: grid; place-items: center; font-weight: 700; margin: 0 auto 10px; font-size: 13px; }
+  .journey .j b { color: var(--navy); display: block; font-size: 14px; }
+  .journey .j span { font-size: 12px; color: var(--muted); }
+  .rail { margin-top: 12px; border-radius: 12px; background: var(--navy); color: #fff; padding: 12px 18px; font-size: 13px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .rail b { color: var(--gold); }
+  .mod { display: flex; flex-direction: column; gap: 8px; transition: transform .15s ease, box-shadow .15s ease; color: inherit; }
+  .mod:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); text-decoration: none; }
+  .mod .top { display: flex; justify-content: space-between; align-items: center; }
+  .mod h3 { margin: 4px 0 0; font-size: 16px; }
+  .mod ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 13px; }
+  .mod .go { margin-top: auto; font-weight: 700; color: var(--red); font-size: 13px; }
+  .who { text-align: center; }
+  .who .avatar { margin: 0 auto 10px; width: 46px; height: 46px; }
+  .scope-col h3 { display: flex; align-items: center; gap: 10px; font-size: 18px; }
+  .scope-col ul { list-style: none; padding: 0; margin: 0; }
+  .scope-col li { padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 13.5px; display: flex; gap: 10px; }
+  .scope-col li:last-child { border-bottom: 0; }
+  .scope-col li::before { content: ""; flex: none; width: 18px; height: 18px; border-radius: 50%; margin-top: 1px; }
+  .c-in li::before { background: var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M6 12l4 4 8-8'/%3E%3C/svg%3E") center/12px no-repeat; }
+  .c-opt li::before { background: var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B1938' stroke-width='3'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/12px no-repeat; }
+  .c-out li::before { background: var(--n-200) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235A657D' stroke-width='3'%3E%3Cpath d='M7 7l10 10M17 7L7 17'/%3E%3C/svg%3E") center/11px no-repeat; }
+  .scope-col li b { color: var(--navy); }
+  .phase { border-left: 3px solid var(--red); padding: 4px 0 4px 18px; }
+  .phase .eyebrow { color: var(--muted); }
+  .cta { background: linear-gradient(135deg, var(--coral), var(--red) 45%, var(--red-deep)); color: #fff; border-radius: 22px; padding: 44px; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+  .cta h2 { color: #fff; font-size: 28px; margin: 0; }
+  .cta p { margin: 6px 0 0; color: #FCE3E5; }
+  .btn-white { background: #fff; color: var(--red); }
+  .foot { background: var(--n-900); color: #8D97AB; padding: 40px 0; font-size: 13px; }
+  .foot img { height: 40px; width: auto; margin-bottom: 12px; }
+  @media (max-width: 1000px) {
+    .hero .wrap-x { grid-template-columns: 1fr; padding: 56px 24px; }
+    .hero h1 { font-size: 36px; }
+    .journey { grid-template-columns: repeat(2, 1fr); }
+    .site-head nav { display: none; }
+  }
+  @media (max-width: 560px) {
+    .wrap-x { padding: 0 16px; }
+    .hero .wrap-x { padding: 44px 16px; }
+    .hero h1 { font-size: 30px; }
+    section.block { padding: 56px 0; }
+    .sec-head h2 { font-size: 24px; }
+    .cta { padding: 28px; }
+    .hero-stats { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-head"><div class="wrap-x">
+  <a href="index.html"><img src="logo-lockup.svg" alt="Speakout, A Center for English Studies"></a>
+  <nav><a href="#journey">How it works</a><a href="#modules">Modules</a><a href="#scope">What's included</a><a href="#plan">Plan</a><a href="style-guide.html">Style guide</a></nav>
+  <a class="btn btn-primary" href="dashboard.html">Open live preview</a>
+</div></header>
+
+<section class="hero"><div class="wrap-x">
+  <div>
+    <div class="eyebrow">Proposal · Speakout Learning Management System</div>
+    <h1>One system to run all of Speakout, <em>campus and online.</em></h1>
+    <p class="lead">From the first enquiry to the final certificate: admissions, physical and online batches, live classes, tests, attendance, fees, salaries and reports, all in one place, in Speakout's own brand.</p>
+    <div class="actions" style="margin-top:26px">
+      <a class="btn btn-primary" href="dashboard.html">See the director dashboard</a>
+      <a class="btn btn-ghost" href="#modules" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.35)">Browse all modules</a>
+    </div>
+  </div>
+  <div class="hero-shot">
+    <div class="row between" style="margin-bottom:12px"><img src="logo-wordmark.svg" alt="" style="height:16px"><span class="badge b-blue">Live preview</span></div>
+    <div class="hero-stats">
+      <div><b>1,284</b><span>Active students</span></div>
+      <div><b>58</b><span>Running batches</span></div>
+      <div><b>91%</b><span>Attendance today</span></div>
+      <div><b>৳ 18.4L</b><span>Collected</span></div>
+      <div><b>86</b><span>New admissions</span></div>
+      <div><b>6.4</b><span>Avg mock band</span></div>
+    </div>
+    <div class="bars" style="height:120px;margin-top:8px">
+      <div class="bar"><div class="stack" style="height:50%;background:var(--red)"></div></div><div class="bar"><div class="stack" style="height:62%;background:var(--red)"></div></div><div class="bar"><div class="stack" style="height:56%;background:var(--red)"></div></div><div class="bar"><div class="stack" style="height:72%;background:var(--red)"></div></div><div class="bar"><div class="stack" style="height:68%;background:var(--red)"></div></div><div class="bar"><div class="stack" style="height:84%;background:var(--navy)"></div></div><div class="bar"><div class="stack" style="height:78%;background:var(--red)"></div></div><div class="bar"><div class="stack" style="height:90%;background:var(--red)"></div></div>
+    </div>
+    <p class="small muted" style="margin:8px 0 0">Sample data, shown for illustration.</p>
+  </div>
+</div></section>
+
+<section class="block" id="journey"><div class="wrap-x">
+  <div class="sec-head"><div class="eyebrow">How it works</div><h2>The whole student journey, connected</h2><p>Each step feeds the next. Nothing is typed twice, and the director can see every step live.</p></div>
+  <div class="journey">
+    <div class="j"><div class="n">1</div><b>Enquiry</b><span>Walk-in, phone, Facebook, website</span></div>
+    <div class="j"><div class="n">2</div><b>Placement test</b><span>Online or on campus, CEFR level</span></div>
+    <div class="j"><div class="n">3</div><b>Enrolment</b><span>Campus, online or hybrid batch</span></div>
+    <div class="j"><div class="n">4</div><b>Learning</b><span>Classes, lessons, homework</span></div>
+    <div class="j"><div class="n">5</div><b>Assessment</b><span>Quizzes, mock tests, bands</span></div>
+    <div class="j"><div class="n">6</div><b>Certificate</b><span>Auto generated, QR verified</span></div>
+    <div class="j"><div class="n">7</div><b>Alumni</b><span>Results, referrals, next course</span></div>
+  </div>
+  <div class="rail"><b>Running underneath every step:</b> fees and instalments · attendance · SMS and notices · teacher workload · reports</div>
+</div></section>
+
+<section class="block alt" id="modules"><div class="wrap-x">
+  <div class="sec-head"><div class="eyebrow">Modules</div><h2>Everything an established English institute needs</h2><p>Click any module to open its screen in the live preview.</p></div>
+  <div class="grid g-3">
+    <a class="card mod" href="dashboard.html"><div class="top"><span class="kpi-icon ic-red">01</span><span class="scope-pill scope-core">Core</span></div><h3>Director dashboard</h3><ul><li>Students, batches, money at a glance</li><li>Alerts that need a decision</li><li>Today's classes and payments</li></ul><span class="go">Open screen →</span></a>
+    <a class="card mod" href="admissions.html"><div class="top"><span class="kpi-icon ic-red">02</span><span class="scope-pill scope-core">Core</span></div><h3>Admissions and leads</h3><ul><li>Lead pipeline by source</li><li>Follow up reminders</li><li>Online admission form and payment</li></ul><span class="go">Open screen →</span></a>
+    <a class="card mod" href="students.html"><div class="top"><span class="kpi-icon ic-red">03</span><span class="scope-pill scope-core">Core</span></div><h3>Student records</h3><ul><li>Profile, guardian, documents</li><li>Full history of batches and fees</li><li>ID cards</li></ul><span class="go">Open screen →</span></a>
+    <a class="card mod" href="batches.html"><div class="top"><span class="kpi-icon ic-blue">04</span><span class="scope-pill scope-core">Core</span></div><h3>Batches and timetable</h3><ul><li>Physical, online and hybrid batches</li><li>Room and teacher clash check</li><li>Waitlists and transfers</li></ul><span class="go">Open screen →</span></a>
+    <a class="card mod" href="courses.html"><div class="top"><span class="kpi-icon ic-blue">05</span><span class="scope-pill scope-core">Core</span></div><h3>Courses and curriculum</h3><ul><li>CEFR levels, units and lessons</li><li>Video, audio, PDF, quizzes</li><li>Question bank</li></ul><span class="go">Open screen →</span></a>
+    <a class="card mod" href="classroom.html"><div class="top"><span class="kpi-icon ic-blue">06</span><span class="scope-pill scope-core">Core</span></div><h3>Online classroom</h3><ul><li>Live classes via Zoom or Meet</li><li>Recordings saved to lessons</li><li>Assignments and discussion</li></ul><span class="go">Open screen →</span></a>
+    <a class="card mod" href="attendance.html"><div class="top"><span class="kpi-icon ic-navy">07</span><span class="scope-pill scope-core">Core</span></div><h3>Attendance</h3><ul><li>QR check-in and teacher roll call</li><li>Auto attendance for online classes</li><li>Absence SMS to guardians</li></ul><span class="go">Open screen →</span></a>
+    <a class="card mod" href="assessments.html"><div class="top"><span class="kpi-icon ic-navy">08</span><span class="scope-pill scope-core">Core</span></div><h3>Tests and certificates</h3><ul><li>Placement and IELTS mock tests</li><li>Band score grading and gradebook</li><li>QR verified certificates</li></ul><span class="go">Open screen →</span></a>
+    <a class="card mod" href="finance.html"><div class="top"><span class="kpi-icon ic-gold">09</span><span class="scope-pill scope-core">Core</span></div><h3>Fees and finance</h3><ul><li>Instalments, discounts, refunds</li><li>bKash, Nagad, card and cash</li><li>Expenses, payroll, profit and loss</li></ul><span class="go">Open screen →</span></a>
+    <a class="card mod" href="staff.html"><div class="top"><span class="kpi-icon ic-gold">10</span><span class="scope-pill scope-core">Core</span></div><h3>Teachers and staff</h3><ul><li>Workload and class logs</li><li>Leave and substitutes</li><li>Student ratings</li></ul><span class="go">Open screen →</span></a>
+    <a class="card mod" href="communication.html"><div class="top"><span class="kpi-icon ic-gold">11</span><span class="scope-pill scope-core">Core</span></div><h3>Messages and notices</h3><ul><li>SMS, email and app notices</li><li>Automatic reminders</li><li>Notice board</li></ul><span class="go">Open screen →</span></a>
+    <a class="card mod" href="reports.html"><div class="top"><span class="kpi-icon ic-coral">12</span><span class="scope-pill scope-core">Core</span></div><h3>Reports and analytics</h3><ul><li>Admissions, academic, finance</li><li>Excel and PDF export</li><li>Branch and course filters</li></ul><span class="go">Open screen →</span></a>
+    <a class="card mod" href="student-portal.html"><div class="top"><span class="kpi-icon ic-coral">13</span><span class="scope-pill scope-core">Core</span></div><h3>Student portal</h3><ul><li>Classes, lessons and results</li><li>Pay fees, download receipts</li><li>Works on any phone</li></ul><span class="go">Open screen →</span></a>
+    <a class="card mod" href="teacher-portal.html"><div class="top"><span class="kpi-icon ic-coral">14</span><span class="scope-pill scope-core">Core</span></div><h3>Teacher portal</h3><ul><li>Today's classes and tasks</li><li>Attendance and grading</li><li>Students at risk</li></ul><span class="go">Open screen →</span></a>
+    <a class="card mod" href="settings.html"><div class="top"><span class="kpi-icon ic-navy">15</span><span class="scope-pill scope-core">Core</span></div><h3>Roles, branches, security</h3><ul><li>Role based access</li><li>Multiple branches</li><li>Activity log and daily backup</li></ul><span class="go">Open screen →</span></a>
+  </div>
+</div></section>
+
+<section class="block"><div class="wrap-x">
+  <div class="sec-head"><div class="eyebrow">Who uses it</div><h2>A personal view for everyone</h2><p>Each person logs in and sees only what their role needs.</p></div>
+  <div class="grid g-4">
+    <div class="card who"><div class="avatar">DR</div><h3>Director</h3><p class="small muted">Full picture, approvals, profit and loss</p></div>
+    <div class="card who"><div class="avatar red">FD</div><h3>Front desk and admissions</h3><p class="small muted">Leads, admissions, fee collection, receipts</p></div>
+    <div class="card who"><div class="avatar gold">AC</div><h3>Accounts</h3><p class="small muted">Dues, expenses, payroll, daily cash</p></div>
+    <div class="card who"><div class="avatar blue">AH</div><h3>Academic team</h3><p class="small muted">Courses, batches, tests, certificates</p></div>
+    <div class="card who"><div class="avatar blue">TR</div><h3>Teachers</h3><p class="small muted">Own classes, attendance, grading</p></div>
+    <div class="card who"><div class="avatar red">ST</div><h3>Students</h3><p class="small muted">Learn, practise, pay, see results</p></div>
+    <div class="card who"><div class="avatar coral">GD</div><h3>Guardians</h3><p class="small muted">Attendance, results, fees <span class="scope-pill scope-opt">Optional</span></p></div>
+    <div class="card who"><div class="avatar gold">CR</div><h3>Corporate clients</h3><p class="small muted">Staff progress reports <span class="scope-pill scope-opt">Optional</span></p></div>
+  </div>
+</div></section>
+
+<section class="block alt" id="scope"><div class="wrap-x">
+  <div class="sec-head"><div class="eyebrow">Scope</div><h2>What Speakout will have</h2><p>Core features come with the system. Optional add-ons can be switched on now or later. Some items are outside the scope of this project.</p></div>
+  <div class="grid g-3">
+    <div class="card scope-col c-in">
+      <h3><span class="scope-pill scope-core">Included</span> Core system</h3>
+      <ul>
+        <li><span><b>Admissions and lead management</b> with online form and placement test</span></li>
+        <li><span><b>Student and guardian records</b>, documents, ID cards</span></li>
+        <li><span><b>Physical, online and hybrid batches</b>, rooms, timetable</span></li>
+        <li><span><b>Course builder</b> with lessons, videos, PDFs, quizzes, homework</span></li>
+        <li><span><b>Live classes</b> through Zoom or Google Meet, recordings</span></li>
+        <li><span><b>Attendance</b> by QR, roll call and online auto tracking</span></li>
+        <li><span><b>Mock tests, gradebook</b> and QR certificates</span></li>
+        <li><span><b>Fees</b>: instalments, discounts, receipts, dues, refunds</span></li>
+        <li><span><b>Online payment</b> with bKash, Nagad and cards</span></li>
+        <li><span><b>Expenses, payroll</b> and monthly profit and loss</span></li>
+        <li><span><b>SMS and email</b> with automatic reminders</span></li>
+        <li><span><b>Student and teacher portals</b>, mobile friendly</span></li>
+        <li><span><b>Reports</b> with Excel and PDF export</span></li>
+        <li><span><b>Roles, branches</b>, activity log, daily backups</span></li>
+        <li><span><b>Staff training</b> and import of existing student data</span></li>
+      </ul>
+    </div>
+    <div class="card scope-col c-opt">
+      <h3><span class="scope-pill scope-opt">Optional</span> Add-ons</h3>
+      <ul>
+        <li><span><b>Native Android and iPhone apps</b> for students</span></li>
+        <li><span><b>Guardian portal</b> for parents of kids and teens</span></li>
+        <li><span><b>WhatsApp Business</b> messages and admission chatbot</span></li>
+        <li><span><b>AI speaking practice</b> with pronunciation and fluency scoring</span></li>
+        <li><span><b>AI writing feedback</b> for IELTS Task 1 and Task 2</span></li>
+        <li><span><b>Built-in video classroom</b>, no Zoom or Meet needed</span></li>
+        <li><span><b>Fingerprint or RFID</b> attendance device integration</span></li>
+        <li><span><b>Full accounting</b>: ledgers, VAT, balance sheet</span></li>
+        <li><span><b>Corporate training portal</b> for company clients</span></li>
+        <li><span><b>Books and materials shop</b> with stock tracking</span></li>
+        <li><span><b>Bangla language</b> interface</span></li>
+        <li><span><b>New Speakout website</b> connected to admissions</span></li>
+      </ul>
+    </div>
+    <div class="card scope-col c-out">
+      <h3><span class="scope-pill" style="background:var(--n-50);color:var(--muted);border:1px solid var(--border)">Not included</span> Outside this project</h3>
+      <ul>
+        <li><span><b>Third party running costs</b>: SMS credits, payment gateway fees, Zoom licences, domain</span></li>
+        <li><span><b>Hardware</b> such as fingerprint machines, tablets, printers</span></li>
+        <li><span><b>Writing course content</b>, lesson videos or test questions</span></li>
+        <li><span><b>Typing old paper records</b> beyond the import template</span></li>
+        <li><span><b>Official IELTS exam booking</b> with British Council or IDP</span></li>
+        <li><span><b>Marketing and ad management</b></span></li>
+      </ul>
+      <div class="notice mt small">Any of these can be discussed separately if needed.</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="block" id="plan"><div class="wrap-x">
+  <div class="sec-head"><div class="eyebrow">Plan</div><h2>How we will build it</h2><p>Delivered in phases, so Speakout starts using the most important parts early.</p></div>
+  <div class="grid g-3">
+    <div class="phase"><div class="eyebrow">Phase 1</div><h3>Discovery and design</h3><p class="muted small">Workshops with the director, front desk, accounts and teachers. Map the current process, fee rules and courses. Final screen designs approved.</p></div>
+    <div class="phase"><div class="eyebrow">Phase 2</div><h3>Run the institute</h3><p class="muted small">Admissions, students, batches, timetable, attendance, fees and payments, SMS, director dashboard. Speakout goes live on daily operations.</p></div>
+    <div class="phase"><div class="eyebrow">Phase 3</div><h3>Teach online</h3><p class="muted small">Courses and lessons, live classes, homework, mock tests, gradebook, certificates, student and teacher portals.</p></div>
+    <div class="phase"><div class="eyebrow">Phase 4</div><h3>Finance and insight</h3><p class="muted small">Expenses, payroll, profit and loss, staff module, full report library, roles and branch settings.</p></div>
+    <div class="phase"><div class="eyebrow">Phase 5</div><h3>Launch and training</h3><p class="muted small">Import existing students, train each team on their screens, run side by side with the old way for a short period, then switch over.</p></div>
+    <div class="phase"><div class="eyebrow">Ongoing</div><h3>Support and growth</h3><p class="muted small">Hosting, backups, updates, fixes and help, plus optional add-ons when Speakout is ready for them.</p></div>
+  </div>
+
+  <div class="grid g-2 mt" style="margin-top:40px">
+    <div class="card">
+      <h3>Built to be safe and reliable</h3>
+      <ul class="muted" style="padding-left:18px;margin:0">
+        <li>Cloud hosted, works from campus, home or phone</li>
+        <li>Encrypted connection, two step login for sensitive roles</li>
+        <li>Automatic daily backups and a full activity log</li>
+        <li>Speakout owns its data and can export it at any time</li>
+        <li>Fast on slow mobile internet</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>What we need from Speakout to start</h3>
+      <ul class="muted" style="padding-left:18px;margin:0">
+        <li>Course list, levels and current fee structure</li>
+        <li>Current batches, rooms and teacher list</li>
+        <li>Existing student list (Excel is fine)</li>
+        <li>Sample receipts, certificates and reports in use today</li>
+        <li>One decision maker for approvals during the build</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="cta mt" style="margin-top:44px">
+    <div><h2>Take a look around the live preview</h2><p>Every screen is clickable. All data is sample data.</p></div>
+    <div class="actions"><a class="btn btn-white" href="dashboard.html">Open the dashboard</a><a class="btn" style="color:#fff;border-color:rgba(255,255,255,.5)" href="style-guide.html">Brand style guide</a></div>
+  </div>
+</div></section>
+
+<footer class="foot"><div class="wrap-x">
+  <img src="logo-lockup-white.svg" alt="Speakout">
+  <p>Proposal prepared for Speakout, A Center for English Studies. This preview shows the planned system with sample data only.</p>
+</div></footer>
+
+</body>
+</html>

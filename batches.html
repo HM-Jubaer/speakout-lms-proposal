@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Batches and Timetable · Speakout LMS</title>
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app" data-page="batches" data-role="Academic coordinator" data-user="AC">
+<main class="main"><div class="content">
+
+  <div class="page-head">
+    <div>
+      <div class="eyebrow">Batches and timetable</div>
+      <h1>Physical, online and hybrid batches</h1>
+      <p>Rooms, teachers and time slots are checked for clashes automatically when a batch is created.</p>
+    </div>
+    <div class="actions"><span class="btn btn-ghost">Room view</span><span class="btn btn-primary">+ Create batch</span></div>
+  </div>
+
+  <div class="grid g-4">
+    <div class="card kpi"><div class="label">On campus batches</div><div class="value">34</div><div class="delta muted">6 rooms + 1 hall</div></div>
+    <div class="card kpi"><div class="label">Online batches</div><div class="value">19</div><div class="delta muted">Zoom / Google Meet</div></div>
+    <div class="card kpi"><div class="label">Hybrid batches</div><div class="value">5</div><div class="delta muted">Campus + live stream</div></div>
+    <div class="card kpi"><div class="label">Average seat fill</div><div class="value">87%</div><div class="delta up">+4% vs last term</div></div>
+  </div>
+
+  <div class="card mt">
+    <div class="card-head"><h2>Weekly timetable</h2>
+      <div class="legend"><span><i style="background:var(--red)"></i>On campus</span><span><i style="background:var(--blue)"></i>Online</span><span><i style="background:var(--gold)"></i>Hybrid</span></div>
+    </div>
+    <div class="table-wrap">
+      <div class="tt">
+        <div class="h"></div><div class="h">Saturday</div><div class="h">Sunday</div><div class="h">Monday</div><div class="h">Tuesday</div><div class="h">Wednesday</div><div class="h">Thursday</div>
+        <div class="t">9:00</div>
+        <div><div class="slot phy"><b>IA-24 IELTS</b>Room 3 · Farzana</div></div><div><div class="slot onl"><b>SE-11 Spoken</b>Zoom · Tanvir</div></div><div><div class="slot phy"><b>IA-24 IELTS</b>Room 3 · Farzana</div></div><div><div class="slot onl"><b>SE-11 Spoken</b>Zoom · Tanvir</div></div><div><div class="slot phy"><b>IA-24 IELTS</b>Room 3 · Farzana</div></div><div></div>
+        <div class="t">11:00</div>
+        <div><div class="slot hyb"><b>IG-09 IELTS Gen</b>Room 2 + live</div></div><div></div><div><div class="slot hyb"><b>IG-09 IELTS Gen</b>Room 2 + live</div></div><div><div class="slot phy"><b>PT-02 PTE</b>Lab · Nabil</div></div><div></div><div><div class="slot phy"><b>PT-02 PTE</b>Lab · Nabil</div></div>
+        <div class="t">3:00</div>
+        <div><div class="slot phy"><b>KE-07 Kids</b>Room 1 · Nusrat</div></div><div><div class="slot phy"><b>KE-08 Kids</b>Room 1 · Nusrat</div></div><div><div class="slot phy"><b>KE-07 Kids</b>Room 1 · Nusrat</div></div><div><div class="slot phy"><b>KE-08 Kids</b>Room 1 · Nusrat</div></div><div></div><div></div>
+        <div class="t">6:30</div>
+        <div><div class="slot onl"><b>BE-03 Business</b>Meet · Sadia</div></div><div><div class="slot phy"><b>IA-28 IELTS</b>Room 3 · Tanvir</div></div><div><div class="slot onl"><b>BE-03 Business</b>Meet · Sadia</div></div><div><div class="slot phy"><b>IA-28 IELTS</b>Room 3 · Tanvir</div></div><div><div class="slot onl"><b>SE-14 Spoken</b>Zoom · Sadia</div></div><div><div class="slot phy"><b>IA-28 IELTS</b>Room 3 · Tanvir</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card flush mt">
+    <div class="card-head"><h2>All batches</h2><div class="chips" data-single><span class="chip on">Running</span><span class="chip">Starting soon</span><span class="chip">Completed</span></div></div>
+    <div class="table-wrap mt"><table class="table">
+      <thead><tr><th>Batch</th><th>Course</th><th>Mode</th><th>Teacher</th><th>Schedule</th><th>Progress</th><th>Seats</th></tr></thead>
+      <tbody>
+        <tr><td><b>IA-24</b></td><td>IELTS Academic</td><td><span class="badge b-red plain">Campus · Room 3</span></td><td>Farzana Haque</td><td>Sat Mon Wed 9:00</td><td><div class="progress" style="width:110px"><i style="width:58%"></i></div><span class="small muted">Week 7 of 12</span></td><td>22 / 24</td></tr>
+        <tr><td><b>SE-11</b></td><td>Spoken English</td><td><span class="badge b-blue plain">Online · Zoom</span></td><td>Tanvir Ahmed</td><td>Sun Tue 9:00</td><td><div class="progress blue" style="width:110px"><i style="width:40%"></i></div><span class="small muted">Week 4 of 10</span></td><td>28 / 30</td></tr>
+        <tr><td><b>IG-09</b></td><td>IELTS General</td><td><span class="badge b-gold plain">Hybrid</span></td><td>Farzana Haque</td><td>Sat Mon 11:00</td><td><div class="progress gold" style="width:110px"><i style="width:75%"></i></div><span class="small muted">Week 9 of 12</span></td><td>18 / 20</td></tr>
+        <tr><td><b>KE-07</b></td><td>Kids English (8 to 11)</td><td><span class="badge b-red plain">Campus · Room 1</span></td><td>Nusrat Jahan</td><td>Sat Mon 3:00</td><td><div class="progress" style="width:110px"><i style="width:30%"></i></div><span class="small muted">Month 2 of 6</span></td><td>15 / 16</td></tr>
+        <tr><td><b>IA-27</b></td><td>IELTS Academic (weekend)</td><td><span class="badge b-red plain">Campus · Hall</span></td><td>Farzana Haque</td><td>Fri 10:00</td><td><span class="badge b-gray">Starts 6 Dec</span></td><td><span class="badge b-coral">Full · 9 waiting</span></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+
+</div></main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
