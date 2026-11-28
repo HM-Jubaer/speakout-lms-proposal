@@ -111,7 +111,7 @@ img { max-width: 100%; display: block; }
 .avatar { width: 36px; height: 36px; border-radius: 50%; background: var(--navy); color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 13px; flex: none; }
 .avatar.sm { width: 28px; height: 28px; font-size: 11px; }
 .avatar.red { background: var(--red); } .avatar.blue { background: var(--blue); } .avatar.gold { background: var(--gold); color: var(--navy); } .avatar.coral { background: var(--coral); }
-.menu-btn { display: none; }
+.topbar .menu-btn { display: none; }
 
 .preview-bar {
   background: var(--gold-soft); color: var(--navy); border-bottom: 1px solid #F3DFA8;
@@ -284,7 +284,7 @@ textarea.input { height: 90px; padding: 10px 12px; resize: vertical; }
   .sidebar { position: fixed; left: 0; top: 0; z-index: 50; width: 270px; transform: translateX(-100%); transition: transform .2s ease; }
   body.nav-open .sidebar { transform: none; box-shadow: var(--shadow-lg); }
   body.nav-open::after { content: ""; position: fixed; inset: 0; background: rgba(6,14,33,.45); z-index: 40; }
-  .menu-btn { display: grid; }
+  .topbar .menu-btn { display: grid; }
   .topbar { padding: 0 16px; }
   .topbar .search, .topbar .branch { display: none; }
   .content { padding: 18px 16px; }
