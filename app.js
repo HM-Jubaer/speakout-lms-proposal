@@ -58,7 +58,7 @@
   const page = app.dataset.page;
   const optional = (app.dataset.optional || '').split(',');
 
-  let nav = `<a class="brand" href="index.html" aria-label="Speakout home"><img src="logo-wordmark-white.svg" alt="Speakout"><span>Learning Management</span></a>`;
+  let nav = `<a class="brand" href="index.html" aria-label="Speakout home"><img class="logo-plate" src="logo-wordmark.png" alt="Speakout"><span>Learning Management</span></a>`;
   NAV.forEach(([g, items]) => {
     nav += `<div class="nav-group">${g}</div>`;
     items.forEach(([id, label, ic]) => {

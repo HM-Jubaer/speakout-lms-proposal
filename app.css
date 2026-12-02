@@ -1,33 +1,32 @@
 /* ==========================================================================
    SPEAKOUT LMS proposal: design system
-   Source of truth: "Speakout Logo And Color Palette (Light).pdf"
-   Colours below are the exact fills from that PDF. Typeface: DM Sans.
+   Colours are sampled from the Speakout logo in use. Typeface: DM Sans.
    ========================================================================== */
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&display=swap");
 
 :root {
   /* Core brand palette */
-  --navy: #0B1938;
-  --red: #C81926;
-  --red-deep: #8A111D;
+  --navy: #0B2560;
+  --red: #E41E26;
+  --red-deep: #A61118;
   /* Extended accent and functional palette */
-  --coral: #F23847;
-  --blue: #1B4596;
-  --gold: #F4B41A;
+  --coral: #F0525A;
+  --blue: #2F55A6;
+  --gold: #F2B705;
   /* Neutral and surface scale */
-  --n-50: #F4F6F9;   /* light surface */
-  --n-200: #DCE1E8;  /* watermark / border */
-  --n-500: #5A657D;  /* muted text */
-  --n-800: #121826;  /* body text */
-  --n-900: #060E21;  /* deepest */
+  --n-50: #F4F6FA;   /* light surface */
+  --n-200: #D6DCE7;  /* watermark / border */
+  --n-500: #56607A;  /* muted text */
+  --n-800: #141A2A;  /* body text */
+  --n-900: #04102D;  /* deepest */
   --white: #FFFFFF;
 
   /* Derived tints (mixes of the palette above, for soft backgrounds only) */
   --red-soft: #FBE8EA;
-  --blue-soft: #E6ECF7;
+  --blue-soft: #E9EFFA;
   --gold-soft: #FEF5DF;
   --coral-soft: #FDE9EB;
-  --navy-soft: #E7E9EE;
+  --navy-soft: #E6EBF5;
 
   /* Semantic */
   --bg: var(--n-50);
@@ -46,8 +45,8 @@
   --radius-sm: 6px;
   --radius: 10px;
   --radius-lg: 16px;
-  --shadow: 0 1px 2px rgba(11, 25, 56, .06), 0 1px 3px rgba(11, 25, 56, .08);
-  --shadow-lg: 0 12px 32px rgba(11, 25, 56, .12);
+  --shadow: 0 1px 2px rgba(11,37,96, .06), 0 1px 3px rgba(11,37,96, .08);
+  --shadow-lg: 0 12px 32px rgba(11,37,96, .12);
   --sidebar: 252px;
   --topbar: 64px;
 }
@@ -82,7 +81,9 @@ img { max-width: 100%; display: block; }
   overflow-y: auto; padding: 20px 14px 28px; display: flex; flex-direction: column; gap: 4px;
 }
 .sidebar .brand { display: block; padding: 6px 8px 18px; }
-.sidebar .brand img { height: 26px; width: auto; }
+/* The logo keeps its own colours, so dark surfaces get a white plate */
+.logo-plate { background: #fff; border-radius: 8px; padding: 5px 9px; box-sizing: border-box; }
+.sidebar .brand img { height: 46px; width: auto; }
 .sidebar .brand span { display: block; margin-top: 6px; font-size: 10px; letter-spacing: .18em; color: #8D97AB; text-transform: uppercase; }
 .nav-group { font-size: 10.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #6F7A92; padding: 14px 10px 6px; }
 .nav-link {
@@ -92,7 +93,7 @@ img { max-width: 100%; display: block; }
 .nav-link svg { width: 18px; height: 18px; flex: none; opacity: .85; }
 .nav-link:hover { background: rgba(255,255,255,.06); color: #fff; text-decoration: none; }
 .nav-link.active { background: var(--red); color: #fff; }
-.nav-link .tag { margin-left: auto; font-size: 9.5px; font-weight: 700; padding: 1px 6px; border-radius: 99px; background: rgba(244,180,26,.18); color: var(--gold); letter-spacing: .04em; }
+.nav-link .tag { margin-left: auto; font-size: 9.5px; font-weight: 700; padding: 1px 6px; border-radius: 99px; background: rgba(242,183,5,.18); color: var(--gold); letter-spacing: .04em; }
 .sidebar .back { margin-top: auto; padding-top: 18px; }
 
 .main { min-width: 0; }
@@ -210,7 +211,7 @@ table.table { width: 100%; border-collapse: collapse; font-size: 13px; }
   height: 40px; border: 1px solid var(--border); border-radius: 8px; padding: 0 12px; font: 14px var(--font); color: var(--text); background: #fff; width: 100%;
 }
 textarea.input { height: 90px; padding: 10px 12px; resize: vertical; }
-.input:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(27,69,150,.15); }
+.input:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(47,85,166,.15); }
 .radio-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .radio-card { border: 1px solid var(--border); border-radius: 10px; padding: 12px; cursor: pointer; }
 .radio-card.on { border-color: var(--red); background: var(--red-soft); }
@@ -283,7 +284,7 @@ textarea.input { height: 90px; padding: 10px 12px; resize: vertical; }
   .app { grid-template-columns: 1fr; }
   .sidebar { position: fixed; left: 0; top: 0; z-index: 50; width: 270px; transform: translateX(-100%); transition: transform .2s ease; }
   body.nav-open .sidebar { transform: none; box-shadow: var(--shadow-lg); }
-  body.nav-open::after { content: ""; position: fixed; inset: 0; background: rgba(6,14,33,.45); z-index: 40; }
+  body.nav-open::after { content: ""; position: fixed; inset: 0; background: rgba(4,16,45,.45); z-index: 40; }
   .topbar .menu-btn { display: grid; }
   .topbar { padding: 0 16px; }
   .topbar .search, .topbar .branch { display: none; }
